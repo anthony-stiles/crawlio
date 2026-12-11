@@ -28,7 +28,7 @@
   "devDependencies": {
     "@crawlio/config": "*",
     "@types/jest": "^30.0.0",
-    "@types/node": "^24.19.2",
+    "@types/node": "^26.6.11",
     "aws-cdk": "2.1146.1",
     "aws-cdk-lib": "2.275.0",
     "constructs": "^10.8.1",
