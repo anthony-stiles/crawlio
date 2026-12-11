@@ -35,7 +35,7 @@
     "@eslint/markdown": "^7.5.1",
     "@types/jest": "^30.0.0",
     "@types/node": "^24.19.2",
-    "eslint": "^9.39.2",
+    "eslint": "^10.16.0",
     "globals": "^17.3.0",
     "jest": "^30.5.2",
     "jiti": "^2.6.1",
