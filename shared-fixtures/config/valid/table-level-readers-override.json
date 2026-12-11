@@ -1,0 +1,46 @@
+{
+    "version": 1,
+    "deployment": "example-dev",
+    "defaults": {
+        "database": "example_lake",
+        "compatibility": {
+            "readers": [
+                "athena-v3",
+                "hive-3"
+            ]
+        }
+    },
+    "tables": [
+        {
+            "name": "inventory",
+            "location": "s3://example-lake/lake/inventory/",
+            "format": {
+                "type": "parquet"
+            },
+            "compatibility": {
+                "readers": [
+                    "spark-4"
+                ]
+            }
+        },
+        {
+            "name": "customers",
+            "location": "s3://example-lake/lake/customers/",
+            "format": {
+                "type": "json"
+            }
+        },
+        {
+            "name": "rates",
+            "location": "s3://example-lake/lake/rates/",
+            "format": {
+                "type": "parquet"
+            },
+            "compatibility": {
+                "readers": [
+                    "unknown"
+                ]
+            }
+        }
+    ]
+}

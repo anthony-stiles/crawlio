@@ -1,0 +1,126 @@
+{
+    "version": 1,
+    "deployment": "example-prod",
+    "defaults": {
+        "database": "example_lake",
+        "mode": "active",
+        "timezone": "America/Chicago",
+        "partitionKeys": [
+            {
+                "name": "arrivalyear",
+                "segment": "arrivalYear={value}",
+                "pattern": "\\d{4}"
+            },
+            {
+                "name": "arrivalmonth",
+                "segment": "arrivalMonth={value}",
+                "pattern": "\\d{2}"
+            },
+            {
+                "name": "arrivalday",
+                "segment": "arrivalDay={value}",
+                "pattern": "\\d{2}"
+            },
+            {
+                "name": "arrivalhour",
+                "segment": "arrivalHour={value}",
+                "pattern": "\\d{2}"
+            }
+        ],
+        "partitionIndex": {
+            "name": "crawler_partition_index"
+        },
+        "evolution": {
+            "preset": "auto",
+            "overrides": {},
+            "bootstrap": false
+        },
+        "compatibility": {
+            "readers": [
+                "unknown"
+            ]
+        },
+        "inspection": {
+            "parquetTailBytes": 65536,
+            "textHeadBytes": 65536,
+            "exactCountMaxBytes": 8388608
+        },
+        "removalGraceSeconds": 1800,
+        "reconcile": {
+            "lookbackHours": 72
+        }
+    },
+    "tables": [
+        {
+            "name": "inventory",
+            "location": "s3://example-lake/lake/inventory/",
+            "format": {
+                "type": "parquet"
+            }
+        },
+        {
+            "name": "rates",
+            "location": "s3://example-lake/lake/rates/",
+            "format": {
+                "type": "csv",
+                "delimiter": ",",
+                "headerLines": 1,
+                "quoteChar": null,
+                "compression": "none"
+            },
+            "columns": [
+                {
+                    "name": "comp_cd",
+                    "type": "string"
+                },
+                {
+                    "name": "rate",
+                    "type": "double"
+                }
+            ]
+        },
+        {
+            "name": "customers",
+            "location": "s3://example-lake/lake/customers/",
+            "format": {
+                "type": "json",
+                "compression": "gzip"
+            },
+            "evolution": {
+                "preset": "additive"
+            },
+            "compatibility": {
+                "readers": [
+                    "athena-v3",
+                    "spark-4"
+                ]
+            },
+            "exclude": [
+                "**/*.tmp"
+            ]
+        }
+    ],
+    "sinks": [
+        {
+            "type": "log"
+        },
+        {
+            "type": "eventbridge",
+            "busName": "crawlio-events",
+            "filter": {
+                "events": [
+                    "PartitionAvailable",
+                    "SchemaChanged",
+                    "SchemaQuarantined"
+                ],
+                "origins": [
+                    "notification",
+                    "reconcile"
+                ],
+                "modes": [
+                    "active"
+                ]
+            }
+        }
+    ]
+}

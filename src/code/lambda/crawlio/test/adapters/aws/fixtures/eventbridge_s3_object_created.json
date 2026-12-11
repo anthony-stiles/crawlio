@@ -1,0 +1,29 @@
+{
+  "version": "0",
+  "id": "17793124-05d4-b198-2fde-7ededc63b103",
+  "detail-type": "Object Created",
+  "source": "aws.s3",
+  "account": "123456789012",
+  "time": "2026-10-27T19:20:00Z",
+  "region": "us-east-1",
+  "resources": [
+    "arn:aws:s3:::example-lake"
+  ],
+  "detail": {
+    "version": "0",
+    "bucket": {
+      "name": "example-lake"
+    },
+    "object": {
+      "key": "lake/inventory/year=2026/month=10/part-8.parquet",
+      "size": 6144,
+      "etag": "7f9b1d3e5a6c8e0b2d4f6a8c0e1b2c56",
+      "version-id": "CG612hodqujkf8FaaNfp8U.R.Ytl1ZAD",
+      "sequencer": "0055AED6DCD90281FB"
+    },
+    "request-id": "N4N7GDK58NMKJ12R",
+    "requester": "123456789012",
+    "source-ip-address": "203.0.113.10",
+    "reason": "PutObject"
+  }
+}

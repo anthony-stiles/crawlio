@@ -1,0 +1,37 @@
+{
+    "version": 1,
+    "deployment": "example-dev",
+    "defaults": {
+        "database": "example_lake"
+    },
+    "tables": [
+        {
+            "name": "inventory",
+            "location": "s3://example-lake/lake/inventory/",
+            "format": {
+                "type": "parquet"
+            }
+        }
+    ],
+    "sinks": [
+        {
+            "type": "eventbridge",
+            "busName": "crawlio-events",
+            "filter": {
+                "origins": [
+                    "operator"
+                ]
+            }
+        },
+        {
+            "type": "log",
+            "filter": {
+                "origins": [
+                    "notification",
+                    "reconcile",
+                    "operator"
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+{
+    "version": 1,
+    "deployment": "example-dev",
+    "defaults": {
+        "database": "example_lake",
+        "compatibility": {
+            "readers": [
+                "spark-3.5",
+                "athena-v3"
+            ]
+        }
+    },
+    "tables": [
+        {
+            "name": "inventory",
+            "location": "s3://example-lake/lake/inventory/",
+            "format": {
+                "type": "parquet"
+            }
+        },
+        {
+            "name": "customers",
+            "location": "s3://example-lake/lake/customers/",
+            "format": {
+                "type": "json"
+            },
+            "compatibility": {}
+        }
+    ]
+}

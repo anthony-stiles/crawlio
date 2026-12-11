@@ -1,0 +1,27 @@
+{
+  "version": "0",
+  "id": "2ee9cc15-d022-99ea-1fb8-1b1bac4850f9",
+  "detail-type": "Object Deleted",
+  "source": "aws.s3",
+  "account": "123456789012",
+  "time": "2026-10-27T20:30:00Z",
+  "region": "us-east-1",
+  "resources": [
+    "arn:aws:s3:::example-lake"
+  ],
+  "detail": {
+    "version": "0",
+    "bucket": {
+      "name": "example-lake"
+    },
+    "object": {
+      "key": "lake/inventory/year=2026/month=10/part-8.parquet",
+      "sequencer": "0055AED6DCD90281FC"
+    },
+    "request-id": "0BH729840619AG5K",
+    "requester": "123456789012",
+    "source-ip-address": "203.0.113.10",
+    "reason": "DeleteObject",
+    "deletion-type": "Permanently Deleted"
+  }
+}

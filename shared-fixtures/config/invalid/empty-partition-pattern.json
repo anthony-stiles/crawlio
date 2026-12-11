@@ -1,0 +1,23 @@
+{
+    "version": 1,
+    "deployment": "example-dev",
+    "defaults": {
+        "database": "example_lake",
+        "partitionKeys": [
+            {
+                "name": "dt",
+                "segment": "dt={value}",
+                "pattern": ""
+            }
+        ]
+    },
+    "tables": [
+        {
+            "name": "inventory",
+            "location": "s3://example-lake/lake/inventory/",
+            "format": {
+                "type": "parquet"
+            }
+        }
+    ]
+}

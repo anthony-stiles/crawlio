@@ -1,0 +1,22 @@
+{
+  "name": "@crawlio/config",
+  "version": "0.1.0-alpha.1",
+  "description": "Shared TypeScript, ESLint and Jest configuration",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "anthonystiles",
+  "license": "Apache-2.0",
+  "type": "commonjs",
+  "exports": {
+    "./default/eslint.config.mjs": {
+      "types": "./default/eslint.config.d.mts",
+      "default": "./default/eslint.config.mjs"
+    },
+    "./default/tsconfig.json": "./default/tsconfig.json",
+    "./default/jest.config.js": "./default/jest.config.js"
+  },
+  "devDependencies": {}
+}

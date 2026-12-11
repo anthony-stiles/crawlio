@@ -1,0 +1,63 @@
+{
+    "version": 1,
+    "deployment": "example-dev",
+    "defaults": {
+        "database": "example_lake",
+        "integrity": "sha256"
+    },
+    "tables": [
+        {
+            "name": "inventory",
+            "location": "s3://example-lake/lake/inventory/",
+            "format": {
+                "type": "parquet"
+            },
+            "evolution": {
+                "preset": "auto"
+            },
+            "integrity": "etag"
+        },
+        {
+            "name": "rates",
+            "location": "s3://example-lake/lake/rates/",
+            "format": {
+                "type": "csv"
+            },
+            "columns": [
+                {
+                    "name": "sku",
+                    "type": "string"
+                },
+                {
+                    "name": "price",
+                    "type": "double"
+                }
+            ],
+            "evolution": {
+                "preset": "additive"
+            }
+        },
+        {
+            "name": "customers",
+            "location": "s3://example-lake/lake/customers/",
+            "format": {
+                "type": "json"
+            },
+            "evolution": {
+                "preset": "manual"
+            },
+            "integrity": "sha256"
+        },
+        {
+            "name": "orders",
+            "location": "s3://example-lake/lake/orders/",
+            "format": {
+                "type": "parquet"
+            },
+            "evolution": {
+                "preset": "strict"
+            },
+            "integrity": "etag"
+        }
+    ]
+}

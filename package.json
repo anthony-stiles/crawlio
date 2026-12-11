@@ -1,0 +1,46 @@
+{
+  "name": "crawlio-monorepo",
+  "version": "0.1.0-alpha.1",
+  "description": "crawlio: serverless, event-driven, config-driven AWS Glue Data Catalog registrar for Hive-partitioned S3 data lakes",
+  "private": true,
+  "workspaces": [
+    "src/config",
+    "src/models",
+    "src/iac"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "eslint src/models src/iac",
+    "test": "npm test --workspaces --if-present",
+    "check": "npm install && npm run build && npm run typecheck && npm run lint && npm test",
+    "validate-all": "bash scripts/validate-all.sh"
+  },
+  "keywords": [
+    "aws",
+    "glue",
+    "data-catalog",
+    "crawler",
+    "cdk",
+    "serverless"
+  ],
+  "author": "anthonystiles",
+  "license": "Apache-2.0",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "@eslint/markdown": "^7.5.1",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.19.2",
+    "eslint": "^9.39.2",
+    "globals": "^17.3.0",
+    "jest": "^30.5.2",
+    "jiti": "^2.6.1",
+    "ts-jest": "^29.4.15",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.72.1"
+  }
+}

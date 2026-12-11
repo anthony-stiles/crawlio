@@ -1,0 +1,28 @@
+{
+  "version": "0",
+  "id": "51b2ff48-0355-ccb2-4ceb-4e4edf7b83c2",
+  "detail-type": "Object Created",
+  "source": "aws.s3",
+  "account": "123456789012",
+  "time": "2026-10-27T19:25:00Z",
+  "region": "us-east-1",
+  "resources": [
+    "arn:aws:s3:::example-lake"
+  ],
+  "detail": {
+    "version": "0",
+    "bucket": {
+      "name": "example-lake"
+    },
+    "object": {
+      "key": "lake/inventory/year=2026/month=10/monthly report+q3%2Bfinal.parquet",
+      "size": 1536,
+      "etag": "8a0c2e4f6b7d9f1c3e5a7b9d1f2c3d67",
+      "sequencer": "0055AED6DCD90281FE"
+    },
+    "request-id": "3EK05C173952DJ8N",
+    "requester": "123456789012",
+    "source-ip-address": "203.0.113.10",
+    "reason": "PutObject"
+  }
+}

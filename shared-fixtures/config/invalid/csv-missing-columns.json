@@ -1,0 +1,16 @@
+{
+    "version": 1,
+    "deployment": "example-dev",
+    "defaults": {
+        "database": "example_lake"
+    },
+    "tables": [
+        {
+            "name": "rates",
+            "location": "s3://example-lake/lake/rates/",
+            "format": {
+                "type": "csv"
+            }
+        }
+    ]
+}

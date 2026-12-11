@@ -1,0 +1,83 @@
+[project]
+name = "crawlio-monorepo"
+version = "0.1.0a1"
+description = "Monorepo for crawlio"
+
+readme = "README.md"
+license = "Apache-2.0"
+
+authors = [{ name = "Anthony Stiles", email = "anthony8stiles+github@gmail.com" }]
+maintainers = [{ name = "Anthony Stiles", email = "anthony8stiles+github@gmail.com" }]
+
+requires-python = ">=3.14"
+dependencies = [
+    "crawlio",
+    "mypy>=1.19.1",
+    "ruff>=0.15.4",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+
+[tool.pytest.ini_options]
+addopts = "--import-mode=importlib --cov=src --cov-report=term-missing --cov-report=html"
+testpaths = ["src/code/lambda/crawlio/test"]
+pythonpath = ["src/code/lambda/crawlio/test"]
+
+[tool.coverage.run]
+source = ["src"]
+branch = true
+omit = ["test/*", "*/__init__.py", "*/migrations/*"]
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 80
+
+[tool.mypy]
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+mypy_path = "$MYPY_CONFIG_FILE_DIR/src/code/lambda/crawlio/src"
+files = [
+    "$MYPY_CONFIG_FILE_DIR/src/code/lambda/crawlio/src",
+    "$MYPY_CONFIG_FILE_DIR/src/code/lambda/crawlio/test",
+]
+exclude = ['(^|/)(node_modules|cdk\.out|dist)(/|$)']
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = ["pyarrow", "pyarrow.*"]
+ignore_missing_imports = true
+
+[tool.pyright]
+typeCheckingMode = "off"
+
+[tool.uv.workspace]
+members = [
+    "src/code/lambda/crawlio",
+]
+
+[tool.uv.sources]
+crawlio = { workspace = true }
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "pytest-cov>=7.0.0",
+    "pytest-mock>=3.15.1",
+    "pytest-mypy>=1.0.1",
+    "hypothesis>=6.140",
+    "moto[glue,s3,dynamodb,sqs,events]>=5.1",
+    "boto3-stubs[glue,s3,dynamodb,events,sqs,stepfunctions]>=1.40",
+    "jsonschema>=4.26.0",
+]

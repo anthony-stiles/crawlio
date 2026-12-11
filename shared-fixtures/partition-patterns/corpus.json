@@ -1,0 +1,3705 @@
+{
+  "version": 1,
+  "patterns": [
+    {
+      "pattern": "a",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "Z",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "_",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": " ",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "-",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "~",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "\u00e9",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "\u65e5",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "\u00a0",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "\u2028",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "\ufeff",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "\ud83d\ude00",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "\ud83d\udca9",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "\ud800\udc00",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "\udbff\udfff",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "\ud7ff",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "\ue000",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "\uffff",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "\u0000",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "\u001f",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "\u007f",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "\t",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "\n",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "\r",
+      "accepted": true,
+      "origin": "grammar:literal"
+    },
+    {
+      "pattern": "abc",
+      "accepted": true,
+      "origin": "grammar:literal-sequence"
+    },
+    {
+      "pattern": "2024",
+      "accepted": true,
+      "origin": "grammar:literal-sequence"
+    },
+    {
+      "pattern": "a-b",
+      "accepted": true,
+      "origin": "grammar:literal-sequence"
+    },
+    {
+      "pattern": "\u00e9\u65e5\ud83d\ude00",
+      "accepted": true,
+      "origin": "grammar:literal-sequence"
+    },
+    {
+      "pattern": "a=b",
+      "accepted": true,
+      "origin": "grammar:literal-sequence"
+    },
+    {
+      "pattern": ".",
+      "accepted": true,
+      "origin": "grammar:dot"
+    },
+    {
+      "pattern": "..",
+      "accepted": true,
+      "origin": "grammar:dot"
+    },
+    {
+      "pattern": "a.b",
+      "accepted": true,
+      "origin": "grammar:dot"
+    },
+    {
+      "pattern": ".a.",
+      "accepted": true,
+      "origin": "grammar:dot"
+    },
+    {
+      "pattern": "\\d",
+      "accepted": true,
+      "origin": "grammar:escape-class"
+    },
+    {
+      "pattern": "\\D",
+      "accepted": true,
+      "origin": "grammar:escape-class"
+    },
+    {
+      "pattern": "\\w",
+      "accepted": true,
+      "origin": "grammar:escape-class"
+    },
+    {
+      "pattern": "\\W",
+      "accepted": true,
+      "origin": "grammar:escape-class"
+    },
+    {
+      "pattern": "\\s",
+      "accepted": true,
+      "origin": "grammar:escape-class"
+    },
+    {
+      "pattern": "\\S",
+      "accepted": true,
+      "origin": "grammar:escape-class"
+    },
+    {
+      "pattern": "\\t",
+      "accepted": true,
+      "origin": "grammar:escape-control"
+    },
+    {
+      "pattern": "\\n",
+      "accepted": true,
+      "origin": "grammar:escape-control"
+    },
+    {
+      "pattern": "\\r",
+      "accepted": true,
+      "origin": "grammar:escape-control"
+    },
+    {
+      "pattern": "\\x00",
+      "accepted": true,
+      "origin": "grammar:escape-hex"
+    },
+    {
+      "pattern": "\\x41",
+      "accepted": true,
+      "origin": "grammar:escape-hex"
+    },
+    {
+      "pattern": "\\xff",
+      "accepted": true,
+      "origin": "grammar:escape-hex"
+    },
+    {
+      "pattern": "\\xAB",
+      "accepted": true,
+      "origin": "grammar:escape-hex"
+    },
+    {
+      "pattern": "\\xaB",
+      "accepted": true,
+      "origin": "grammar:escape-hex"
+    },
+    {
+      "pattern": "\\u0000",
+      "accepted": true,
+      "origin": "grammar:escape-unicode"
+    },
+    {
+      "pattern": "\\u0041",
+      "accepted": true,
+      "origin": "grammar:escape-unicode"
+    },
+    {
+      "pattern": "\\u00E9",
+      "accepted": true,
+      "origin": "grammar:escape-unicode"
+    },
+    {
+      "pattern": "\\ud7ff",
+      "accepted": true,
+      "origin": "grammar:escape-unicode"
+    },
+    {
+      "pattern": "\\ue000",
+      "accepted": true,
+      "origin": "grammar:escape-unicode"
+    },
+    {
+      "pattern": "\\uffff",
+      "accepted": true,
+      "origin": "grammar:escape-unicode"
+    },
+    {
+      "pattern": "\\uAbCd",
+      "accepted": true,
+      "origin": "grammar:escape-unicode"
+    },
+    {
+      "pattern": "\\\\",
+      "accepted": true,
+      "origin": "grammar:escape-metacharacter"
+    },
+    {
+      "pattern": "\\^",
+      "accepted": true,
+      "origin": "grammar:escape-metacharacter"
+    },
+    {
+      "pattern": "\\$",
+      "accepted": true,
+      "origin": "grammar:escape-metacharacter"
+    },
+    {
+      "pattern": "\\.",
+      "accepted": true,
+      "origin": "grammar:escape-metacharacter"
+    },
+    {
+      "pattern": "\\|",
+      "accepted": true,
+      "origin": "grammar:escape-metacharacter"
+    },
+    {
+      "pattern": "\\?",
+      "accepted": true,
+      "origin": "grammar:escape-metacharacter"
+    },
+    {
+      "pattern": "\\*",
+      "accepted": true,
+      "origin": "grammar:escape-metacharacter"
+    },
+    {
+      "pattern": "\\+",
+      "accepted": true,
+      "origin": "grammar:escape-metacharacter"
+    },
+    {
+      "pattern": "\\(",
+      "accepted": true,
+      "origin": "grammar:escape-metacharacter"
+    },
+    {
+      "pattern": "\\)",
+      "accepted": true,
+      "origin": "grammar:escape-metacharacter"
+    },
+    {
+      "pattern": "\\[",
+      "accepted": true,
+      "origin": "grammar:escape-metacharacter"
+    },
+    {
+      "pattern": "\\]",
+      "accepted": true,
+      "origin": "grammar:escape-metacharacter"
+    },
+    {
+      "pattern": "\\{",
+      "accepted": true,
+      "origin": "grammar:escape-metacharacter"
+    },
+    {
+      "pattern": "\\}",
+      "accepted": true,
+      "origin": "grammar:escape-metacharacter"
+    },
+    {
+      "pattern": "\\d\\D\\w\\W\\s\\S",
+      "accepted": true,
+      "origin": "grammar:escape-sequence"
+    },
+    {
+      "pattern": "\\t\\n\\r",
+      "accepted": true,
+      "origin": "grammar:escape-sequence"
+    },
+    {
+      "pattern": "\\x41\\u00e9",
+      "accepted": true,
+      "origin": "grammar:escape-sequence"
+    },
+    {
+      "pattern": "\\\\\\^\\$\\.\\|\\?\\*\\+\\(\\)\\[\\]\\{\\}",
+      "accepted": true,
+      "origin": "grammar:escape-sequence"
+    },
+    {
+      "pattern": "\\\\d",
+      "accepted": true,
+      "origin": "grammar:escape-sequence"
+    },
+    {
+      "pattern": "[a]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[abc123]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[\u00e9]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[\ud83d\ude00]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[&]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[|]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[~]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[.]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[$]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[?]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[(]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[{]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[}]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[ ]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[a&b]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[a|b]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[a~b]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[&|~]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[&a&]",
+      "accepted": true,
+      "origin": "grammar:class-literal"
+    },
+    {
+      "pattern": "[^a]",
+      "accepted": true,
+      "origin": "grammar:class-negated"
+    },
+    {
+      "pattern": "[^ab]",
+      "accepted": true,
+      "origin": "grammar:class-negated"
+    },
+    {
+      "pattern": "[^/]",
+      "accepted": true,
+      "origin": "grammar:class-negated"
+    },
+    {
+      "pattern": "[^\ud83d\ude00]",
+      "accepted": true,
+      "origin": "grammar:class-negated"
+    },
+    {
+      "pattern": "[^.]",
+      "accepted": true,
+      "origin": "grammar:class-negated"
+    },
+    {
+      "pattern": "[^&]",
+      "accepted": true,
+      "origin": "grammar:class-negated"
+    },
+    {
+      "pattern": "[^{]",
+      "accepted": true,
+      "origin": "grammar:class-negated"
+    },
+    {
+      "pattern": "[a-z]",
+      "accepted": true,
+      "origin": "grammar:class-range"
+    },
+    {
+      "pattern": "[A-Z]",
+      "accepted": true,
+      "origin": "grammar:class-range"
+    },
+    {
+      "pattern": "[0-9]",
+      "accepted": true,
+      "origin": "grammar:class-range"
+    },
+    {
+      "pattern": "[a-a]",
+      "accepted": true,
+      "origin": "grammar:class-range"
+    },
+    {
+      "pattern": "[a-zA-Z0-9_]",
+      "accepted": true,
+      "origin": "grammar:class-range"
+    },
+    {
+      "pattern": "[\u00e9-\u00fc]",
+      "accepted": true,
+      "origin": "grammar:class-range"
+    },
+    {
+      "pattern": "[\ud83d\ude00-\ud83d\ude3f]",
+      "accepted": true,
+      "origin": "grammar:class-range"
+    },
+    {
+      "pattern": "[\\x41-\\x5a]",
+      "accepted": true,
+      "origin": "grammar:class-range"
+    },
+    {
+      "pattern": "[\\u0000-\\uffff]",
+      "accepted": true,
+      "origin": "grammar:class-range"
+    },
+    {
+      "pattern": "[\\ud7ff-\\ue000]",
+      "accepted": true,
+      "origin": "grammar:class-range"
+    },
+    {
+      "pattern": "[A-Za-z0-9_\\-]",
+      "accepted": true,
+      "origin": "grammar:class-range"
+    },
+    {
+      "pattern": "[\\d]",
+      "accepted": true,
+      "origin": "grammar:class-escape"
+    },
+    {
+      "pattern": "[\\D]",
+      "accepted": true,
+      "origin": "grammar:class-escape"
+    },
+    {
+      "pattern": "[\\w]",
+      "accepted": true,
+      "origin": "grammar:class-escape"
+    },
+    {
+      "pattern": "[\\W]",
+      "accepted": true,
+      "origin": "grammar:class-escape"
+    },
+    {
+      "pattern": "[\\s]",
+      "accepted": true,
+      "origin": "grammar:class-escape"
+    },
+    {
+      "pattern": "[\\S]",
+      "accepted": true,
+      "origin": "grammar:class-escape"
+    },
+    {
+      "pattern": "[\\d\\w\\s\\D\\W\\S]",
+      "accepted": true,
+      "origin": "grammar:class-escape"
+    },
+    {
+      "pattern": "[a\\d]",
+      "accepted": true,
+      "origin": "grammar:class-escape"
+    },
+    {
+      "pattern": "[\\da]",
+      "accepted": true,
+      "origin": "grammar:class-escape"
+    },
+    {
+      "pattern": "[^a-z\\d]",
+      "accepted": true,
+      "origin": "grammar:class-escape"
+    },
+    {
+      "pattern": "[\\d\\-a]",
+      "accepted": true,
+      "origin": "grammar:class-escape"
+    },
+    {
+      "pattern": "[\\t]",
+      "accepted": true,
+      "origin": "grammar:class-control-escape"
+    },
+    {
+      "pattern": "[\\n]",
+      "accepted": true,
+      "origin": "grammar:class-control-escape"
+    },
+    {
+      "pattern": "[\\t\\n\\r]",
+      "accepted": true,
+      "origin": "grammar:class-control-escape"
+    },
+    {
+      "pattern": "[\\x41]",
+      "accepted": true,
+      "origin": "grammar:class-control-escape"
+    },
+    {
+      "pattern": "[a\\x41\\u00e9]",
+      "accepted": true,
+      "origin": "grammar:class-control-escape"
+    },
+    {
+      "pattern": "[\\t-\\r]",
+      "accepted": true,
+      "origin": "grammar:class-control-escape"
+    },
+    {
+      "pattern": "[^\\x00-\\x1f]",
+      "accepted": true,
+      "origin": "grammar:class-control-escape"
+    },
+    {
+      "pattern": "[\\\\]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-metacharacter"
+    },
+    {
+      "pattern": "[\\^]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-metacharacter"
+    },
+    {
+      "pattern": "[\\$]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-metacharacter"
+    },
+    {
+      "pattern": "[\\.]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-metacharacter"
+    },
+    {
+      "pattern": "[\\|]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-metacharacter"
+    },
+    {
+      "pattern": "[\\?]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-metacharacter"
+    },
+    {
+      "pattern": "[\\*]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-metacharacter"
+    },
+    {
+      "pattern": "[\\+]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-metacharacter"
+    },
+    {
+      "pattern": "[\\(]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-metacharacter"
+    },
+    {
+      "pattern": "[\\)]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-metacharacter"
+    },
+    {
+      "pattern": "[\\[]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-metacharacter"
+    },
+    {
+      "pattern": "[\\]]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-metacharacter"
+    },
+    {
+      "pattern": "[\\{]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-metacharacter"
+    },
+    {
+      "pattern": "[\\}]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-metacharacter"
+    },
+    {
+      "pattern": "[\\-]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-metacharacter"
+    },
+    {
+      "pattern": "[\\(-\\)]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-range-endpoint"
+    },
+    {
+      "pattern": "[\\^-a]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-range-endpoint"
+    },
+    {
+      "pattern": "[\\]-a]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-range-endpoint"
+    },
+    {
+      "pattern": "[\\[-\\]]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-range-endpoint"
+    },
+    {
+      "pattern": "[\\\\-a]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-range-endpoint"
+    },
+    {
+      "pattern": "[\\--a]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-range-endpoint"
+    },
+    {
+      "pattern": "[\\{-\\}]",
+      "accepted": true,
+      "origin": "grammar:class-escaped-range-endpoint"
+    },
+    {
+      "pattern": "[a\\^]",
+      "accepted": true,
+      "origin": "grammar:class-mixed"
+    },
+    {
+      "pattern": "[\\]\\[\\^\\-]",
+      "accepted": true,
+      "origin": "grammar:class-mixed"
+    },
+    {
+      "pattern": "[^\\]]",
+      "accepted": true,
+      "origin": "grammar:class-mixed"
+    },
+    {
+      "pattern": "[a\\\\]",
+      "accepted": true,
+      "origin": "grammar:class-mixed"
+    },
+    {
+      "pattern": "[^a\\-z]",
+      "accepted": true,
+      "origin": "grammar:class-mixed"
+    },
+    {
+      "pattern": "[a-z\\d_]",
+      "accepted": true,
+      "origin": "grammar:class-mixed"
+    },
+    {
+      "pattern": "[a-c\\-x-z]",
+      "accepted": true,
+      "origin": "grammar:class-mixed"
+    },
+    {
+      "pattern": "[\\-a-c]",
+      "accepted": true,
+      "origin": "grammar:class-mixed"
+    },
+    {
+      "pattern": "[a-c\\-]",
+      "accepted": true,
+      "origin": "grammar:class-mixed"
+    },
+    {
+      "pattern": "[a\\|\\|b]",
+      "accepted": true,
+      "origin": "grammar:class-mixed"
+    },
+    {
+      "pattern": "[\\||]",
+      "accepted": true,
+      "origin": "grammar:class-mixed"
+    },
+    {
+      "pattern": "[|\\|]",
+      "accepted": true,
+      "origin": "grammar:class-mixed"
+    },
+    {
+      "pattern": "a*",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a+",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a?",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{3}",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{0}",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{1000}",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{0001}",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{2,}",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{0,}",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{2,5}",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{0,1000}",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{1000,1000}",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a*?",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a+?",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a??",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{3}?",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{0}?",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{1000}?",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{0001}?",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{2,}?",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{0,}?",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{2,5}?",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{0,1000}?",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{1000,1000}?",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "(?:ab)*",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "(?:ab)+",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "(?:ab)?",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "(?:ab){3}",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "(?:ab){0}",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "(?:ab){1000}",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "(?:ab){0001}",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "(?:ab){2,}",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "(?:ab){0,}",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "(?:ab){2,5}",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "(?:ab){0,1000}",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "(?:ab){1000,1000}",
+      "accepted": true,
+      "origin": "grammar:quantifier"
+    },
+    {
+      "pattern": "a{0000}",
+      "accepted": true,
+      "origin": "grammar:quantifier-bound"
+    },
+    {
+      "pattern": "a{0,0}",
+      "accepted": true,
+      "origin": "grammar:quantifier-bound"
+    },
+    {
+      "pattern": "a{1,1}",
+      "accepted": true,
+      "origin": "grammar:quantifier-bound"
+    },
+    {
+      "pattern": "a{0003,0005}",
+      "accepted": true,
+      "origin": "grammar:quantifier-bound"
+    },
+    {
+      "pattern": "a{1000,}",
+      "accepted": true,
+      "origin": "grammar:quantifier-bound"
+    },
+    {
+      "pattern": "a{1000,}?",
+      "accepted": true,
+      "origin": "grammar:quantifier-bound"
+    },
+    {
+      "pattern": "a{0000,1000}",
+      "accepted": true,
+      "origin": "grammar:quantifier-bound"
+    },
+    {
+      "pattern": "a{0,0001}",
+      "accepted": true,
+      "origin": "grammar:quantifier-bound"
+    },
+    {
+      "pattern": "\u00e9*",
+      "accepted": true,
+      "origin": "grammar:quantifier-atom"
+    },
+    {
+      "pattern": "\ud83d\ude00*",
+      "accepted": true,
+      "origin": "grammar:quantifier-atom"
+    },
+    {
+      "pattern": "\\x41*",
+      "accepted": true,
+      "origin": "grammar:quantifier-atom"
+    },
+    {
+      "pattern": "\\u00e9*",
+      "accepted": true,
+      "origin": "grammar:quantifier-atom"
+    },
+    {
+      "pattern": "\\.*",
+      "accepted": true,
+      "origin": "grammar:quantifier-atom"
+    },
+    {
+      "pattern": "(a)*",
+      "accepted": true,
+      "origin": "grammar:quantifier-atom"
+    },
+    {
+      "pattern": "()*",
+      "accepted": true,
+      "origin": "grammar:quantifier-atom"
+    },
+    {
+      "pattern": "[^a]*",
+      "accepted": true,
+      "origin": "grammar:quantifier-atom"
+    },
+    {
+      "pattern": "a*b+c?",
+      "accepted": true,
+      "origin": "grammar:quantifier-sequence"
+    },
+    {
+      "pattern": "\\d+\\.\\d+",
+      "accepted": true,
+      "origin": "grammar:quantifier-sequence"
+    },
+    {
+      "pattern": "a{2}b{3,}c{1,4}?",
+      "accepted": true,
+      "origin": "grammar:quantifier-sequence"
+    },
+    {
+      "pattern": "(a|b)*c",
+      "accepted": true,
+      "origin": "grammar:quantifier-sequence"
+    },
+    {
+      "pattern": "(?:a*)*",
+      "accepted": true,
+      "origin": "grammar:quantifier-sequence"
+    },
+    {
+      "pattern": "(?:)*",
+      "accepted": true,
+      "origin": "grammar:quantifier-sequence"
+    },
+    {
+      "pattern": "(?:)+",
+      "accepted": true,
+      "origin": "grammar:quantifier-sequence"
+    },
+    {
+      "pattern": "()+?",
+      "accepted": true,
+      "origin": "grammar:quantifier-sequence"
+    },
+    {
+      "pattern": "(a|)*",
+      "accepted": true,
+      "origin": "grammar:quantifier-sequence"
+    },
+    {
+      "pattern": "(a)",
+      "accepted": true,
+      "origin": "grammar:group"
+    },
+    {
+      "pattern": "(?:a)",
+      "accepted": true,
+      "origin": "grammar:group"
+    },
+    {
+      "pattern": "(?=a)",
+      "accepted": true,
+      "origin": "grammar:group"
+    },
+    {
+      "pattern": "(?!a)",
+      "accepted": true,
+      "origin": "grammar:group"
+    },
+    {
+      "pattern": "()",
+      "accepted": true,
+      "origin": "grammar:group"
+    },
+    {
+      "pattern": "(?:)",
+      "accepted": true,
+      "origin": "grammar:group"
+    },
+    {
+      "pattern": "(?=)",
+      "accepted": true,
+      "origin": "grammar:group"
+    },
+    {
+      "pattern": "(?!)",
+      "accepted": true,
+      "origin": "grammar:group"
+    },
+    {
+      "pattern": "(a|b)",
+      "accepted": true,
+      "origin": "grammar:group"
+    },
+    {
+      "pattern": "(?:a|b)",
+      "accepted": true,
+      "origin": "grammar:group"
+    },
+    {
+      "pattern": "(a|)",
+      "accepted": true,
+      "origin": "grammar:group"
+    },
+    {
+      "pattern": "(|a)",
+      "accepted": true,
+      "origin": "grammar:group"
+    },
+    {
+      "pattern": "(?:|a)",
+      "accepted": true,
+      "origin": "grammar:group"
+    },
+    {
+      "pattern": "(?:(a))",
+      "accepted": true,
+      "origin": "grammar:group"
+    },
+    {
+      "pattern": "(?=(?!a))",
+      "accepted": true,
+      "origin": "grammar:group"
+    },
+    {
+      "pattern": "(a)(b)",
+      "accepted": true,
+      "origin": "grammar:group"
+    },
+    {
+      "pattern": "(?:19|20)\\d{2}",
+      "accepted": true,
+      "origin": "grammar:group"
+    },
+    {
+      "pattern": "a|b",
+      "accepted": true,
+      "origin": "grammar:alternation"
+    },
+    {
+      "pattern": "a|",
+      "accepted": true,
+      "origin": "grammar:alternation"
+    },
+    {
+      "pattern": "|a",
+      "accepted": true,
+      "origin": "grammar:alternation"
+    },
+    {
+      "pattern": "|",
+      "accepted": true,
+      "origin": "grammar:alternation"
+    },
+    {
+      "pattern": "||",
+      "accepted": true,
+      "origin": "grammar:alternation"
+    },
+    {
+      "pattern": "a||b",
+      "accepted": true,
+      "origin": "grammar:alternation"
+    },
+    {
+      "pattern": "a|b|c",
+      "accepted": true,
+      "origin": "grammar:alternation"
+    },
+    {
+      "pattern": "ab|cd",
+      "accepted": true,
+      "origin": "grammar:alternation"
+    },
+    {
+      "pattern": "us|eu",
+      "accepted": true,
+      "origin": "grammar:alternation"
+    },
+    {
+      "pattern": "\\d+|\\w+",
+      "accepted": true,
+      "origin": "grammar:alternation"
+    },
+    {
+      "pattern": "^a|b$",
+      "accepted": true,
+      "origin": "grammar:alternation"
+    },
+    {
+      "pattern": "\u00e9|\u65e5|\ud83d\ude00",
+      "accepted": true,
+      "origin": "grammar:alternation"
+    },
+    {
+      "pattern": "^",
+      "accepted": true,
+      "origin": "grammar:assertion"
+    },
+    {
+      "pattern": "$",
+      "accepted": true,
+      "origin": "grammar:assertion"
+    },
+    {
+      "pattern": "\\b",
+      "accepted": true,
+      "origin": "grammar:assertion"
+    },
+    {
+      "pattern": "\\B",
+      "accepted": true,
+      "origin": "grammar:assertion"
+    },
+    {
+      "pattern": "^$",
+      "accepted": true,
+      "origin": "grammar:assertion"
+    },
+    {
+      "pattern": "^a$",
+      "accepted": true,
+      "origin": "grammar:assertion"
+    },
+    {
+      "pattern": "\\ba\\b",
+      "accepted": true,
+      "origin": "grammar:assertion"
+    },
+    {
+      "pattern": "^^",
+      "accepted": true,
+      "origin": "grammar:assertion"
+    },
+    {
+      "pattern": "\\b\\B",
+      "accepted": true,
+      "origin": "grammar:assertion"
+    },
+    {
+      "pattern": "(?=a)b",
+      "accepted": true,
+      "origin": "grammar:assertion"
+    },
+    {
+      "pattern": "(?!a)b",
+      "accepted": true,
+      "origin": "grammar:assertion"
+    },
+    {
+      "pattern": "a(?=b)",
+      "accepted": true,
+      "origin": "grammar:assertion"
+    },
+    {
+      "pattern": "^(?!tmp)[a-z]+$",
+      "accepted": true,
+      "origin": "grammar:assertion"
+    },
+    {
+      "pattern": "(?=\\d)\\w{1,8}",
+      "accepted": true,
+      "origin": "grammar:assertion"
+    },
+    {
+      "pattern": "\\bx\\B",
+      "accepted": true,
+      "origin": "grammar:assertion"
+    },
+    {
+      "pattern": "(?=a)(?!b)",
+      "accepted": true,
+      "origin": "grammar:assertion"
+    },
+    {
+      "pattern": "\\d{4}-\\d{2}-\\d{2}",
+      "accepted": true,
+      "origin": "grammar:sequence"
+    },
+    {
+      "pattern": "[a-z]+[0-9]*",
+      "accepted": true,
+      "origin": "grammar:sequence"
+    },
+    {
+      "pattern": "^[A-Za-z0-9_\\-]+$",
+      "accepted": true,
+      "origin": "grammar:sequence"
+    },
+    {
+      "pattern": "\\d+/\\d+",
+      "accepted": true,
+      "origin": "grammar:sequence"
+    },
+    {
+      "pattern": "foo\\b.*",
+      "accepted": true,
+      "origin": "grammar:sequence"
+    },
+    {
+      "pattern": "a\\sb",
+      "accepted": true,
+      "origin": "grammar:sequence"
+    },
+    {
+      "pattern": "\\d{1,2}",
+      "accepted": true,
+      "origin": "grammar:sequence"
+    },
+    {
+      "pattern": "\\d{8}",
+      "accepted": true,
+      "origin": "grammar:sequence"
+    },
+    {
+      "pattern": "[^/]+",
+      "accepted": true,
+      "origin": "grammar:sequence"
+    },
+    {
+      "pattern": "(?:[a-z]+-)*[a-z]+",
+      "accepted": true,
+      "origin": "grammar:sequence"
+    },
+    {
+      "pattern": "v\\d+(?:\\.\\d+)*",
+      "accepted": true,
+      "origin": "grammar:sequence"
+    },
+    {
+      "pattern": "((((((((a))))))))",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "((((((((((((((((((((((((((((((((a))))))))))))))))))))))))))))))))",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "(?:(?:(?:(?:(?:(?:(?:(?:a))))))))",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:a))))))))))))))))))))))))))))))))",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "(?=(?=(?=(?=(?=(?=(?=(?=a))))))))",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=a))))))))))))))))))))))))))))))))",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "(?!(?!(?!(?!(?!(?!(?!(?!a))))))))",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!a))))))))))))))))))))))))))))))))",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "((?:(?=(?!(a)))))",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=a)))))))))))))))))))))))))))))))",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!a))))))))))))))))))))))))))))))))",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)(a)",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)(?:a)",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "((((((((((((((((((((((((((((((((a)(b))))))))))))))))))))))))))))))))",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?=a)(?!b))))))))))))))))))))))))))))))))",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "((((((((((((((((a))))))))))))))))((((((((((((((((b))))))))))))))))",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "((((((((((((((((((((((((((((((((a|b))))))))))))))))))))))))))))))))",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:))))))))))))))))))))))))))))))))",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:a)*)*)*)*)*)*)*)*)*)*)*)*)*)*)*)*)*)*)*)*)*)*)*)*)*)*)*)*)*)*)*)*",
+      "accepted": true,
+      "origin": "grammar:nesting"
+    },
+    {
+      "pattern": "^(?:19|20)\\d{2}$",
+      "accepted": true,
+      "origin": "grammar:combination"
+    },
+    {
+      "pattern": "[a-z]+(?:-[a-z]+)*",
+      "accepted": true,
+      "origin": "grammar:combination"
+    },
+    {
+      "pattern": "(?:[a-z]+|\\d+)(?:_[a-z\\d]+)*",
+      "accepted": true,
+      "origin": "grammar:combination"
+    },
+    {
+      "pattern": "^(?:(?:a|b)(?:c|d))+$",
+      "accepted": true,
+      "origin": "grammar:combination"
+    },
+    {
+      "pattern": "(?!tmp)[^/]+",
+      "accepted": true,
+      "origin": "grammar:combination"
+    },
+    {
+      "pattern": "(?:\\d{1,3}\\.){3}\\d{1,3}",
+      "accepted": true,
+      "origin": "grammar:combination"
+    },
+    {
+      "pattern": "\\bfoo\\b|\\bbar\\b",
+      "accepted": true,
+      "origin": "grammar:combination"
+    },
+    {
+      "pattern": "x*(?:y|)z?",
+      "accepted": true,
+      "origin": "grammar:combination"
+    },
+    {
+      "pattern": "^*",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "^?",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "^{2}",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "$*",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "$?",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "${2}",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "\\b*",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "\\b?",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "\\b{2}",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "\\B*",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "\\B?",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "\\B{2}",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "(?=a)*",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "(?=a)?",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "(?=a){2}",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "(?!a)*",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "(?!a)?",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "(?!a){2}",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "(?=)*",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "(?=)?",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "(?=){2}",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "(?=a)*a",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "^*a",
+      "accepted": false,
+      "origin": "mutation:quantified-assertion"
+    },
+    {
+      "pattern": "*",
+      "accepted": false,
+      "origin": "mutation:dangling-quantifier"
+    },
+    {
+      "pattern": "+",
+      "accepted": false,
+      "origin": "mutation:dangling-quantifier"
+    },
+    {
+      "pattern": "{2}",
+      "accepted": false,
+      "origin": "mutation:dangling-quantifier"
+    },
+    {
+      "pattern": "a|*",
+      "accepted": false,
+      "origin": "mutation:dangling-quantifier"
+    },
+    {
+      "pattern": "a|+",
+      "accepted": false,
+      "origin": "mutation:dangling-quantifier"
+    },
+    {
+      "pattern": "a|{2}",
+      "accepted": false,
+      "origin": "mutation:dangling-quantifier"
+    },
+    {
+      "pattern": "(*)",
+      "accepted": false,
+      "origin": "mutation:dangling-quantifier"
+    },
+    {
+      "pattern": "(+)",
+      "accepted": false,
+      "origin": "mutation:dangling-quantifier"
+    },
+    {
+      "pattern": "({2})",
+      "accepted": false,
+      "origin": "mutation:dangling-quantifier"
+    },
+    {
+      "pattern": "(?:*)",
+      "accepted": false,
+      "origin": "mutation:dangling-quantifier"
+    },
+    {
+      "pattern": "(?:+)",
+      "accepted": false,
+      "origin": "mutation:dangling-quantifier"
+    },
+    {
+      "pattern": "(?:{2})",
+      "accepted": false,
+      "origin": "mutation:dangling-quantifier"
+    },
+    {
+      "pattern": "(?=*)",
+      "accepted": false,
+      "origin": "mutation:dangling-quantifier"
+    },
+    {
+      "pattern": "(?=+)",
+      "accepted": false,
+      "origin": "mutation:dangling-quantifier"
+    },
+    {
+      "pattern": "(?={2})",
+      "accepted": false,
+      "origin": "mutation:dangling-quantifier"
+    },
+    {
+      "pattern": "(?!*)",
+      "accepted": false,
+      "origin": "mutation:dangling-quantifier"
+    },
+    {
+      "pattern": "(?!+)",
+      "accepted": false,
+      "origin": "mutation:dangling-quantifier"
+    },
+    {
+      "pattern": "(?!{2})",
+      "accepted": false,
+      "origin": "mutation:dangling-quantifier"
+    },
+    {
+      "pattern": "a*+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a++",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a?+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a{3}+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a{0}+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a{1000}+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a{0001}+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a{2,}+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a{0,}+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a{2,5}+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a{0,1000}+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a{1000,1000}+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a*?+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a+?+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a??+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a{3}?+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a{0}?+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a{1000}?+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a{0001}?+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a{2,}?+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a{0,}?+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a{2,5}?+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a{0,1000}?+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a{1000,1000}?+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "\\d*+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "\\d?+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "(?:ab)*+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "(?:ab)?+",
+      "accepted": false,
+      "origin": "mutation:possessive-quantifier"
+    },
+    {
+      "pattern": "a**",
+      "accepted": false,
+      "origin": "mutation:double-quantifier"
+    },
+    {
+      "pattern": "a*{2}",
+      "accepted": false,
+      "origin": "mutation:double-quantifier"
+    },
+    {
+      "pattern": "a+*",
+      "accepted": false,
+      "origin": "mutation:double-quantifier"
+    },
+    {
+      "pattern": "a+{2}",
+      "accepted": false,
+      "origin": "mutation:double-quantifier"
+    },
+    {
+      "pattern": "a?*",
+      "accepted": false,
+      "origin": "mutation:double-quantifier"
+    },
+    {
+      "pattern": "a?{2}",
+      "accepted": false,
+      "origin": "mutation:double-quantifier"
+    },
+    {
+      "pattern": "a{2}*",
+      "accepted": false,
+      "origin": "mutation:double-quantifier"
+    },
+    {
+      "pattern": "a{2}{2}",
+      "accepted": false,
+      "origin": "mutation:double-quantifier"
+    },
+    {
+      "pattern": "a*??",
+      "accepted": false,
+      "origin": "mutation:double-quantifier"
+    },
+    {
+      "pattern": "a*?{2}",
+      "accepted": false,
+      "origin": "mutation:double-quantifier"
+    },
+    {
+      "pattern": "a+??",
+      "accepted": false,
+      "origin": "mutation:double-quantifier"
+    },
+    {
+      "pattern": "a+?{2}",
+      "accepted": false,
+      "origin": "mutation:double-quantifier"
+    },
+    {
+      "pattern": "a???",
+      "accepted": false,
+      "origin": "mutation:double-quantifier"
+    },
+    {
+      "pattern": "a??{2}",
+      "accepted": false,
+      "origin": "mutation:double-quantifier"
+    },
+    {
+      "pattern": "a{2}??",
+      "accepted": false,
+      "origin": "mutation:double-quantifier"
+    },
+    {
+      "pattern": "a{2}?{2}",
+      "accepted": false,
+      "origin": "mutation:double-quantifier"
+    },
+    {
+      "pattern": "{",
+      "accepted": false,
+      "origin": "mutation:lone-brace"
+    },
+    {
+      "pattern": "a{",
+      "accepted": false,
+      "origin": "mutation:lone-brace"
+    },
+    {
+      "pattern": "a{x}",
+      "accepted": false,
+      "origin": "mutation:lone-brace"
+    },
+    {
+      "pattern": "a{1,2",
+      "accepted": false,
+      "origin": "mutation:lone-brace"
+    },
+    {
+      "pattern": "{3}",
+      "accepted": false,
+      "origin": "mutation:lone-brace"
+    },
+    {
+      "pattern": "a{,3}",
+      "accepted": false,
+      "origin": "mutation:lone-brace"
+    },
+    {
+      "pattern": "a{1,2,3}",
+      "accepted": false,
+      "origin": "mutation:lone-brace"
+    },
+    {
+      "pattern": "a{ 1}",
+      "accepted": false,
+      "origin": "mutation:lone-brace"
+    },
+    {
+      "pattern": "a{1.5}",
+      "accepted": false,
+      "origin": "mutation:lone-brace"
+    },
+    {
+      "pattern": "a{\u0663}",
+      "accepted": false,
+      "origin": "mutation:lone-brace"
+    },
+    {
+      "pattern": "}",
+      "accepted": false,
+      "origin": "mutation:lone-brace"
+    },
+    {
+      "pattern": "}a",
+      "accepted": false,
+      "origin": "mutation:lone-brace"
+    },
+    {
+      "pattern": "a}",
+      "accepted": false,
+      "origin": "mutation:lone-brace"
+    },
+    {
+      "pattern": "a{1}}",
+      "accepted": false,
+      "origin": "mutation:lone-brace"
+    },
+    {
+      "pattern": "a{{1}}",
+      "accepted": false,
+      "origin": "mutation:lone-brace"
+    },
+    {
+      "pattern": "]",
+      "accepted": false,
+      "origin": "mutation:lone-bracket"
+    },
+    {
+      "pattern": "a]",
+      "accepted": false,
+      "origin": "mutation:lone-bracket"
+    },
+    {
+      "pattern": "]a",
+      "accepted": false,
+      "origin": "mutation:lone-bracket"
+    },
+    {
+      "pattern": "a]]",
+      "accepted": false,
+      "origin": "mutation:lone-bracket"
+    },
+    {
+      "pattern": "(])",
+      "accepted": false,
+      "origin": "mutation:lone-bracket"
+    },
+    {
+      "pattern": "[a]]",
+      "accepted": false,
+      "origin": "mutation:lone-bracket"
+    },
+    {
+      "pattern": "a|]",
+      "accepted": false,
+      "origin": "mutation:lone-bracket"
+    },
+    {
+      "pattern": "\\d]",
+      "accepted": false,
+      "origin": "mutation:lone-bracket"
+    },
+    {
+      "pattern": "a{1001}",
+      "accepted": false,
+      "origin": "mutation:repetition-bound"
+    },
+    {
+      "pattern": "a{1001,}",
+      "accepted": false,
+      "origin": "mutation:repetition-bound"
+    },
+    {
+      "pattern": "a{0,1001}",
+      "accepted": false,
+      "origin": "mutation:repetition-bound"
+    },
+    {
+      "pattern": "a{2000}",
+      "accepted": false,
+      "origin": "mutation:repetition-bound"
+    },
+    {
+      "pattern": "a{10000}",
+      "accepted": false,
+      "origin": "mutation:repetition-bound"
+    },
+    {
+      "pattern": "a{99999999999}",
+      "accepted": false,
+      "origin": "mutation:repetition-bound"
+    },
+    {
+      "pattern": "a{01000}",
+      "accepted": false,
+      "origin": "mutation:repetition-bound"
+    },
+    {
+      "pattern": "a{00001}",
+      "accepted": false,
+      "origin": "mutation:repetition-bound"
+    },
+    {
+      "pattern": "a{2,1}",
+      "accepted": false,
+      "origin": "mutation:repetition-bound"
+    },
+    {
+      "pattern": "a{1000,999}",
+      "accepted": false,
+      "origin": "mutation:repetition-bound"
+    },
+    {
+      "pattern": "a{1,0}",
+      "accepted": false,
+      "origin": "mutation:repetition-bound"
+    },
+    {
+      "pattern": "a{0001,0000}",
+      "accepted": false,
+      "origin": "mutation:repetition-bound"
+    },
+    {
+      "pattern": "a{1,99999999999}",
+      "accepted": false,
+      "origin": "mutation:repetition-bound"
+    },
+    {
+      "pattern": "\\d{1001}",
+      "accepted": false,
+      "origin": "mutation:repetition-bound"
+    },
+    {
+      "pattern": "(?:a){1001}",
+      "accepted": false,
+      "origin": "mutation:repetition-bound"
+    },
+    {
+      "pattern": "a{1001}?",
+      "accepted": false,
+      "origin": "mutation:repetition-bound"
+    },
+    {
+      "pattern": "[",
+      "accepted": false,
+      "origin": "mutation:unterminated-class"
+    },
+    {
+      "pattern": "[a",
+      "accepted": false,
+      "origin": "mutation:unterminated-class"
+    },
+    {
+      "pattern": "[a-",
+      "accepted": false,
+      "origin": "mutation:unterminated-class"
+    },
+    {
+      "pattern": "[^",
+      "accepted": false,
+      "origin": "mutation:unterminated-class"
+    },
+    {
+      "pattern": "[a-z",
+      "accepted": false,
+      "origin": "mutation:unterminated-class"
+    },
+    {
+      "pattern": "[\\d",
+      "accepted": false,
+      "origin": "mutation:unterminated-class"
+    },
+    {
+      "pattern": "[a\\]",
+      "accepted": false,
+      "origin": "mutation:unterminated-class"
+    },
+    {
+      "pattern": "[\\",
+      "accepted": false,
+      "origin": "mutation:unterminated-class"
+    },
+    {
+      "pattern": "([a)",
+      "accepted": false,
+      "origin": "mutation:unterminated-class"
+    },
+    {
+      "pattern": "(",
+      "accepted": false,
+      "origin": "mutation:unterminated-group"
+    },
+    {
+      "pattern": "(a",
+      "accepted": false,
+      "origin": "mutation:unterminated-group"
+    },
+    {
+      "pattern": "(?:a",
+      "accepted": false,
+      "origin": "mutation:unterminated-group"
+    },
+    {
+      "pattern": "(?=a",
+      "accepted": false,
+      "origin": "mutation:unterminated-group"
+    },
+    {
+      "pattern": "(?!a",
+      "accepted": false,
+      "origin": "mutation:unterminated-group"
+    },
+    {
+      "pattern": "((a)",
+      "accepted": false,
+      "origin": "mutation:unterminated-group"
+    },
+    {
+      "pattern": "(a|b",
+      "accepted": false,
+      "origin": "mutation:unterminated-group"
+    },
+    {
+      "pattern": "(?:",
+      "accepted": false,
+      "origin": "mutation:unterminated-group"
+    },
+    {
+      "pattern": "(?=",
+      "accepted": false,
+      "origin": "mutation:unterminated-group"
+    },
+    {
+      "pattern": "(?!",
+      "accepted": false,
+      "origin": "mutation:unterminated-group"
+    },
+    {
+      "pattern": ")",
+      "accepted": false,
+      "origin": "mutation:unbalanced-close"
+    },
+    {
+      "pattern": "a)",
+      "accepted": false,
+      "origin": "mutation:unbalanced-close"
+    },
+    {
+      "pattern": "(a))",
+      "accepted": false,
+      "origin": "mutation:unbalanced-close"
+    },
+    {
+      "pattern": ")a",
+      "accepted": false,
+      "origin": "mutation:unbalanced-close"
+    },
+    {
+      "pattern": "a)b",
+      "accepted": false,
+      "origin": "mutation:unbalanced-close"
+    },
+    {
+      "pattern": "(a)|b)",
+      "accepted": false,
+      "origin": "mutation:unbalanced-close"
+    },
+    {
+      "pattern": "())",
+      "accepted": false,
+      "origin": "mutation:unbalanced-close"
+    },
+    {
+      "pattern": "(?:a))",
+      "accepted": false,
+      "origin": "mutation:unbalanced-close"
+    },
+    {
+      "pattern": "(?=a))",
+      "accepted": false,
+      "origin": "mutation:unbalanced-close"
+    },
+    {
+      "pattern": ")(",
+      "accepted": false,
+      "origin": "mutation:unbalanced-close"
+    },
+    {
+      "pattern": "[]",
+      "accepted": false,
+      "origin": "mutation:empty-class"
+    },
+    {
+      "pattern": "[^]",
+      "accepted": false,
+      "origin": "mutation:empty-class"
+    },
+    {
+      "pattern": "[]a",
+      "accepted": false,
+      "origin": "mutation:empty-class"
+    },
+    {
+      "pattern": "a[]",
+      "accepted": false,
+      "origin": "mutation:empty-class"
+    },
+    {
+      "pattern": "[]*",
+      "accepted": false,
+      "origin": "mutation:empty-class"
+    },
+    {
+      "pattern": "[^]+",
+      "accepted": false,
+      "origin": "mutation:empty-class"
+    },
+    {
+      "pattern": "([])",
+      "accepted": false,
+      "origin": "mutation:empty-class"
+    },
+    {
+      "pattern": "[]|a",
+      "accepted": false,
+      "origin": "mutation:empty-class"
+    },
+    {
+      "pattern": "[]a]",
+      "accepted": false,
+      "origin": "mutation:empty-class"
+    },
+    {
+      "pattern": "[^]a]",
+      "accepted": false,
+      "origin": "mutation:empty-class"
+    },
+    {
+      "pattern": "[z-a]",
+      "accepted": false,
+      "origin": "mutation:range-order"
+    },
+    {
+      "pattern": "[9-0]",
+      "accepted": false,
+      "origin": "mutation:range-order"
+    },
+    {
+      "pattern": "[Z-A]",
+      "accepted": false,
+      "origin": "mutation:range-order"
+    },
+    {
+      "pattern": "[\\x7a-\\x61]",
+      "accepted": false,
+      "origin": "mutation:range-order"
+    },
+    {
+      "pattern": "[\\u0078-\\u0061]",
+      "accepted": false,
+      "origin": "mutation:range-order"
+    },
+    {
+      "pattern": "[\u00fc-\u00e9]",
+      "accepted": false,
+      "origin": "mutation:range-order"
+    },
+    {
+      "pattern": "[\ud83d\ude3f-\ud83d\ude00]",
+      "accepted": false,
+      "origin": "mutation:range-order"
+    },
+    {
+      "pattern": "[^z-a]",
+      "accepted": false,
+      "origin": "mutation:range-order"
+    },
+    {
+      "pattern": "[a-zz-a]",
+      "accepted": false,
+      "origin": "mutation:range-order"
+    },
+    {
+      "pattern": "[\\uffff-\\u0000]",
+      "accepted": false,
+      "origin": "mutation:range-order"
+    },
+    {
+      "pattern": "[\\--\\+]",
+      "accepted": false,
+      "origin": "mutation:range-order"
+    },
+    {
+      "pattern": "[\\]-\\[]",
+      "accepted": false,
+      "origin": "mutation:range-order"
+    },
+    {
+      "pattern": "[a-]",
+      "accepted": false,
+      "origin": "mutation:class-hyphen"
+    },
+    {
+      "pattern": "[-a]",
+      "accepted": false,
+      "origin": "mutation:class-hyphen"
+    },
+    {
+      "pattern": "[-]",
+      "accepted": false,
+      "origin": "mutation:class-hyphen"
+    },
+    {
+      "pattern": "[\\w-]",
+      "accepted": false,
+      "origin": "mutation:class-hyphen"
+    },
+    {
+      "pattern": "[\\d-]",
+      "accepted": false,
+      "origin": "mutation:class-hyphen"
+    },
+    {
+      "pattern": "[a-b-c]",
+      "accepted": false,
+      "origin": "mutation:class-hyphen"
+    },
+    {
+      "pattern": "[a--b]",
+      "accepted": false,
+      "origin": "mutation:class-hyphen"
+    },
+    {
+      "pattern": "[--a]",
+      "accepted": false,
+      "origin": "mutation:class-hyphen"
+    },
+    {
+      "pattern": "[a-z-]",
+      "accepted": false,
+      "origin": "mutation:class-hyphen"
+    },
+    {
+      "pattern": "[^-a]",
+      "accepted": false,
+      "origin": "mutation:class-hyphen"
+    },
+    {
+      "pattern": "[^a-]",
+      "accepted": false,
+      "origin": "mutation:class-hyphen"
+    },
+    {
+      "pattern": "[+--]",
+      "accepted": false,
+      "origin": "mutation:class-hyphen"
+    },
+    {
+      "pattern": "[-\\x41]",
+      "accepted": false,
+      "origin": "mutation:class-hyphen"
+    },
+    {
+      "pattern": "[a-z-9]",
+      "accepted": false,
+      "origin": "mutation:class-hyphen"
+    },
+    {
+      "pattern": "[a^]",
+      "accepted": false,
+      "origin": "mutation:class-caret"
+    },
+    {
+      "pattern": "[^^]",
+      "accepted": false,
+      "origin": "mutation:class-caret"
+    },
+    {
+      "pattern": "[a^b]",
+      "accepted": false,
+      "origin": "mutation:class-caret"
+    },
+    {
+      "pattern": "[^a^]",
+      "accepted": false,
+      "origin": "mutation:class-caret"
+    },
+    {
+      "pattern": "[\\d^]",
+      "accepted": false,
+      "origin": "mutation:class-caret"
+    },
+    {
+      "pattern": "[a-z^]",
+      "accepted": false,
+      "origin": "mutation:class-caret"
+    },
+    {
+      "pattern": "[a^-z]",
+      "accepted": false,
+      "origin": "mutation:class-caret"
+    },
+    {
+      "pattern": "[+-^]",
+      "accepted": false,
+      "origin": "mutation:class-caret"
+    },
+    {
+      "pattern": "[\\^^]",
+      "accepted": false,
+      "origin": "mutation:class-caret"
+    },
+    {
+      "pattern": "[\u00e9^]",
+      "accepted": false,
+      "origin": "mutation:class-caret"
+    },
+    {
+      "pattern": "[[]",
+      "accepted": false,
+      "origin": "mutation:class-bracket"
+    },
+    {
+      "pattern": "[a[]",
+      "accepted": false,
+      "origin": "mutation:class-bracket"
+    },
+    {
+      "pattern": "[[a]]",
+      "accepted": false,
+      "origin": "mutation:class-bracket"
+    },
+    {
+      "pattern": "[[:alpha:]]",
+      "accepted": false,
+      "origin": "mutation:class-bracket"
+    },
+    {
+      "pattern": "[^[]",
+      "accepted": false,
+      "origin": "mutation:class-bracket"
+    },
+    {
+      "pattern": "[\\d[]",
+      "accepted": false,
+      "origin": "mutation:class-bracket"
+    },
+    {
+      "pattern": "[[a-z]",
+      "accepted": false,
+      "origin": "mutation:class-bracket"
+    },
+    {
+      "pattern": "[a-[]",
+      "accepted": false,
+      "origin": "mutation:class-bracket"
+    },
+    {
+      "pattern": "[a-z&&[^aeiou]]",
+      "accepted": false,
+      "origin": "mutation:class-bracket"
+    },
+    {
+      "pattern": "[a&&b]",
+      "accepted": false,
+      "origin": "mutation:class-set-operator"
+    },
+    {
+      "pattern": "[a||b]",
+      "accepted": false,
+      "origin": "mutation:class-set-operator"
+    },
+    {
+      "pattern": "[a~~b]",
+      "accepted": false,
+      "origin": "mutation:class-set-operator"
+    },
+    {
+      "pattern": "[&&]",
+      "accepted": false,
+      "origin": "mutation:class-set-operator"
+    },
+    {
+      "pattern": "[||]",
+      "accepted": false,
+      "origin": "mutation:class-set-operator"
+    },
+    {
+      "pattern": "[~~]",
+      "accepted": false,
+      "origin": "mutation:class-set-operator"
+    },
+    {
+      "pattern": "[a&&]",
+      "accepted": false,
+      "origin": "mutation:class-set-operator"
+    },
+    {
+      "pattern": "[^&&a]",
+      "accepted": false,
+      "origin": "mutation:class-set-operator"
+    },
+    {
+      "pattern": "[&&&]",
+      "accepted": false,
+      "origin": "mutation:class-set-operator"
+    },
+    {
+      "pattern": "[\\d&&\\w]",
+      "accepted": false,
+      "origin": "mutation:class-set-operator"
+    },
+    {
+      "pattern": "[!-&&]",
+      "accepted": false,
+      "origin": "mutation:class-set-operator"
+    },
+    {
+      "pattern": "[&&-z]",
+      "accepted": false,
+      "origin": "mutation:class-set-operator"
+    },
+    {
+      "pattern": "[\\d-z]",
+      "accepted": false,
+      "origin": "mutation:class-escape"
+    },
+    {
+      "pattern": "[a-\\d]",
+      "accepted": false,
+      "origin": "mutation:class-escape"
+    },
+    {
+      "pattern": "[\\w-\\w]",
+      "accepted": false,
+      "origin": "mutation:class-escape"
+    },
+    {
+      "pattern": "[\\s-a]",
+      "accepted": false,
+      "origin": "mutation:class-escape"
+    },
+    {
+      "pattern": "[\\D-\\W]",
+      "accepted": false,
+      "origin": "mutation:class-escape"
+    },
+    {
+      "pattern": "[\\x41-\\d]",
+      "accepted": false,
+      "origin": "mutation:class-escape"
+    },
+    {
+      "pattern": "[^\\d-z]",
+      "accepted": false,
+      "origin": "mutation:class-escape"
+    },
+    {
+      "pattern": "[\\b]",
+      "accepted": false,
+      "origin": "mutation:class-escape"
+    },
+    {
+      "pattern": "[\\B]",
+      "accepted": false,
+      "origin": "mutation:class-escape"
+    },
+    {
+      "pattern": "[a\\b]",
+      "accepted": false,
+      "origin": "mutation:class-escape"
+    },
+    {
+      "pattern": "a\\-b",
+      "accepted": false,
+      "origin": "mutation:escaped-hyphen-outside-class"
+    },
+    {
+      "pattern": "\\-",
+      "accepted": false,
+      "origin": "mutation:escaped-hyphen-outside-class"
+    },
+    {
+      "pattern": "\\-\\-",
+      "accepted": false,
+      "origin": "mutation:escaped-hyphen-outside-class"
+    },
+    {
+      "pattern": "(\\-)",
+      "accepted": false,
+      "origin": "mutation:escaped-hyphen-outside-class"
+    },
+    {
+      "pattern": "[a]\\-",
+      "accepted": false,
+      "origin": "mutation:escaped-hyphen-outside-class"
+    },
+    {
+      "pattern": "a|\\-",
+      "accepted": false,
+      "origin": "mutation:escaped-hyphen-outside-class"
+    },
+    {
+      "pattern": "a\\-*",
+      "accepted": false,
+      "origin": "mutation:escaped-hyphen-outside-class"
+    },
+    {
+      "pattern": "\\a",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\c",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\e",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\f",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\g",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\h",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\i",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\j",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\k",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\l",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\m",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\o",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\p",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\q",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\v",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\y",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\z",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\A",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\C",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\E",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\F",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\G",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\H",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\I",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\J",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\K",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\L",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\M",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\N",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\O",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\P",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\Q",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\R",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\T",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\U",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\V",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\X",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\Y",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\Z",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\0",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\1",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\2",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\3",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\4",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\5",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\6",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\7",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\8",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\9",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\/",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\!",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\#",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\\u00e9",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\\ud83d\ude00",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "\\",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "a\\",
+      "accepted": false,
+      "origin": "mutation:unsupported-escape"
+    },
+    {
+      "pattern": "[\\A]",
+      "accepted": false,
+      "origin": "mutation:unsupported-class-escape"
+    },
+    {
+      "pattern": "[\\Z]",
+      "accepted": false,
+      "origin": "mutation:unsupported-class-escape"
+    },
+    {
+      "pattern": "[\\0]",
+      "accepted": false,
+      "origin": "mutation:unsupported-class-escape"
+    },
+    {
+      "pattern": "[\\p]",
+      "accepted": false,
+      "origin": "mutation:unsupported-class-escape"
+    },
+    {
+      "pattern": "[\\/]",
+      "accepted": false,
+      "origin": "mutation:unsupported-class-escape"
+    },
+    {
+      "pattern": "[\\\u00e9]",
+      "accepted": false,
+      "origin": "mutation:unsupported-class-escape"
+    },
+    {
+      "pattern": "[\\&]",
+      "accepted": false,
+      "origin": "mutation:unsupported-class-escape"
+    },
+    {
+      "pattern": "[\\&&]",
+      "accepted": false,
+      "origin": "mutation:unsupported-class-escape"
+    },
+    {
+      "pattern": "\\x",
+      "accepted": false,
+      "origin": "mutation:malformed-hex-escape"
+    },
+    {
+      "pattern": "\\x4",
+      "accepted": false,
+      "origin": "mutation:malformed-hex-escape"
+    },
+    {
+      "pattern": "\\x4g",
+      "accepted": false,
+      "origin": "mutation:malformed-hex-escape"
+    },
+    {
+      "pattern": "\\xg1",
+      "accepted": false,
+      "origin": "mutation:malformed-hex-escape"
+    },
+    {
+      "pattern": "\\x{41}",
+      "accepted": false,
+      "origin": "mutation:malformed-hex-escape"
+    },
+    {
+      "pattern": "\\u",
+      "accepted": false,
+      "origin": "mutation:malformed-hex-escape"
+    },
+    {
+      "pattern": "\\u0",
+      "accepted": false,
+      "origin": "mutation:malformed-hex-escape"
+    },
+    {
+      "pattern": "\\u004g",
+      "accepted": false,
+      "origin": "mutation:malformed-hex-escape"
+    },
+    {
+      "pattern": "\\u{41}",
+      "accepted": false,
+      "origin": "mutation:malformed-hex-escape"
+    },
+    {
+      "pattern": "\\u{1F600}",
+      "accepted": false,
+      "origin": "mutation:malformed-hex-escape"
+    },
+    {
+      "pattern": "\\uzzzz",
+      "accepted": false,
+      "origin": "mutation:malformed-hex-escape"
+    },
+    {
+      "pattern": "[\\x4]",
+      "accepted": false,
+      "origin": "mutation:malformed-hex-escape"
+    },
+    {
+      "pattern": "[\\u00]",
+      "accepted": false,
+      "origin": "mutation:malformed-hex-escape"
+    },
+    {
+      "pattern": "\\ud800",
+      "accepted": false,
+      "origin": "mutation:surrogate-escape"
+    },
+    {
+      "pattern": "\\udbff",
+      "accepted": false,
+      "origin": "mutation:surrogate-escape"
+    },
+    {
+      "pattern": "\\udc00",
+      "accepted": false,
+      "origin": "mutation:surrogate-escape"
+    },
+    {
+      "pattern": "\\uDFFF",
+      "accepted": false,
+      "origin": "mutation:surrogate-escape"
+    },
+    {
+      "pattern": "\\ud83d\\ude00",
+      "accepted": false,
+      "origin": "mutation:surrogate-escape"
+    },
+    {
+      "pattern": "[\\ud800]",
+      "accepted": false,
+      "origin": "mutation:surrogate-escape"
+    },
+    {
+      "pattern": "[\\uD83D\\uDE00-\\uD83D\\uDE4F]",
+      "accepted": false,
+      "origin": "mutation:surrogate-escape"
+    },
+    {
+      "pattern": "[\\ud800-\\udfff]",
+      "accepted": false,
+      "origin": "mutation:surrogate-escape"
+    },
+    {
+      "pattern": "a\\ud800",
+      "accepted": false,
+      "origin": "mutation:surrogate-escape"
+    },
+    {
+      "pattern": "\ud800",
+      "accepted": false,
+      "origin": "mutation:lone-surrogate-literal"
+    },
+    {
+      "pattern": "\udbff",
+      "accepted": false,
+      "origin": "mutation:lone-surrogate-literal"
+    },
+    {
+      "pattern": "\udc00",
+      "accepted": false,
+      "origin": "mutation:lone-surrogate-literal"
+    },
+    {
+      "pattern": "\udfff",
+      "accepted": false,
+      "origin": "mutation:lone-surrogate-literal"
+    },
+    {
+      "pattern": "a\ud800",
+      "accepted": false,
+      "origin": "mutation:lone-surrogate-literal"
+    },
+    {
+      "pattern": "\ud800a",
+      "accepted": false,
+      "origin": "mutation:lone-surrogate-literal"
+    },
+    {
+      "pattern": "abc\ud800",
+      "accepted": false,
+      "origin": "mutation:lone-surrogate-literal"
+    },
+    {
+      "pattern": "\udc00\ud800",
+      "accepted": false,
+      "origin": "mutation:lone-surrogate-literal"
+    },
+    {
+      "pattern": "[\ud800]",
+      "accepted": false,
+      "origin": "mutation:lone-surrogate-literal"
+    },
+    {
+      "pattern": "[a-\udfff]",
+      "accepted": false,
+      "origin": "mutation:lone-surrogate-literal"
+    },
+    {
+      "pattern": "(?i)a",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?i)",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?u)sku",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?iu)sku",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?L)sku",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?i-s:a)",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?i:a)",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?a:\\d)",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?x: a )",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?P<y>a)",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?P<y>\\d+)",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?<y>a)",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?<y>\\d+)",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?P=y)",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?<=a)b",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?<!a)b",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?<=a|bc)d",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?>a)",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?>a|b)",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?#c)a",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?#)",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?(1)a|b)",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?|a|b)",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(??a)",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "x(?i)",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "a(?i)b",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(?<y",
+      "accepted": false,
+      "origin": "mutation:group-opener"
+    },
+    {
+      "pattern": "(a)\\1",
+      "accepted": false,
+      "origin": "mutation:backreference"
+    },
+    {
+      "pattern": "(a)\\2",
+      "accepted": false,
+      "origin": "mutation:backreference"
+    },
+    {
+      "pattern": "(a)\\10",
+      "accepted": false,
+      "origin": "mutation:backreference"
+    },
+    {
+      "pattern": "\\k<y>",
+      "accepted": false,
+      "origin": "mutation:backreference"
+    },
+    {
+      "pattern": "(?P<y>a)(?P=y)",
+      "accepted": false,
+      "origin": "mutation:backreference"
+    },
+    {
+      "pattern": "\\g<1>",
+      "accepted": false,
+      "origin": "mutation:backreference"
+    },
+    {
+      "pattern": "\\k{y}",
+      "accepted": false,
+      "origin": "mutation:backreference"
+    },
+    {
+      "pattern": "(\\w)\\1+",
+      "accepted": false,
+      "origin": "mutation:backreference"
+    },
+    {
+      "pattern": "\\p{L}",
+      "accepted": false,
+      "origin": "mutation:property-escape"
+    },
+    {
+      "pattern": "\\P{L}",
+      "accepted": false,
+      "origin": "mutation:property-escape"
+    },
+    {
+      "pattern": "\\pL",
+      "accepted": false,
+      "origin": "mutation:property-escape"
+    },
+    {
+      "pattern": "\\p{Script=Greek}",
+      "accepted": false,
+      "origin": "mutation:property-escape"
+    },
+    {
+      "pattern": "\\N{LATIN SMALL LETTER A}",
+      "accepted": false,
+      "origin": "mutation:property-escape"
+    },
+    {
+      "pattern": "\\Qa.b\\E",
+      "accepted": false,
+      "origin": "mutation:property-escape"
+    },
+    {
+      "pattern": "\\cA",
+      "accepted": false,
+      "origin": "mutation:property-escape"
+    },
+    {
+      "pattern": "[\\p{L}]",
+      "accepted": false,
+      "origin": "mutation:property-escape"
+    },
+    {
+      "pattern": "\\Aa",
+      "accepted": false,
+      "origin": "mutation:input-anchor-escape"
+    },
+    {
+      "pattern": "a\\Z",
+      "accepted": false,
+      "origin": "mutation:input-anchor-escape"
+    },
+    {
+      "pattern": "a\\z",
+      "accepted": false,
+      "origin": "mutation:input-anchor-escape"
+    },
+    {
+      "pattern": "^\\Aa",
+      "accepted": false,
+      "origin": "mutation:input-anchor-escape"
+    },
+    {
+      "pattern": "\\Aa\\Z",
+      "accepted": false,
+      "origin": "mutation:input-anchor-escape"
+    },
+    {
+      "pattern": "(\\A)",
+      "accepted": false,
+      "origin": "mutation:input-anchor-escape"
+    },
+    {
+      "pattern": "(((((((((((((((((((((((((((((((((a)))))))))))))))))))))))))))))))))",
+      "accepted": false,
+      "origin": "mutation:group-nesting"
+    },
+    {
+      "pattern": "(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:(?:a)))))))))))))))))))))))))))))))))",
+      "accepted": false,
+      "origin": "mutation:group-nesting"
+    },
+    {
+      "pattern": "(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=a)))))))))))))))))))))))))))))))))",
+      "accepted": false,
+      "origin": "mutation:group-nesting"
+    },
+    {
+      "pattern": "(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!(?!a)))))))))))))))))))))))))))))))))",
+      "accepted": false,
+      "origin": "mutation:group-nesting"
+    },
+    {
+      "pattern": "((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!(a)))))))))))))))))))))))))))))))))",
+      "accepted": false,
+      "origin": "mutation:group-nesting"
+    },
+    {
+      "pattern": "((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:(?=(?!((?:a))))))))))))))))))))))))))))))))))",
+      "accepted": false,
+      "origin": "mutation:group-nesting"
+    },
+    {
+      "pattern": "((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((a))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))",
+      "accepted": false,
+      "origin": "mutation:group-nesting"
+    },
+    {
+      "pattern": "(((((((((((((((((((((((((((((((((a)(b)))))))))))))))))))))))))))))))))",
+      "accepted": false,
+      "origin": "mutation:group-nesting"
+    },
+    {
+      "pattern": "((((((((((((((((((((((((((((((((a(b)))))))))))))))))))))))))))))))))",
+      "accepted": false,
+      "origin": "mutation:group-nesting"
+    },
+    {
+      "pattern": "(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=(?=a|b)))))))))))))))))))))))))))))))))",
+      "accepted": false,
+      "origin": "mutation:group-nesting"
+    },
+    {
+      "pattern": "\u00e9)",
+      "accepted": false,
+      "origin": "mutation:append-close-parenthesis"
+    },
+    {
+      "pattern": "\\d{4})",
+      "accepted": false,
+      "origin": "mutation:append-close-parenthesis"
+    },
+    {
+      "pattern": "[a-z]+)",
+      "accepted": false,
+      "origin": "mutation:append-close-parenthesis"
+    },
+    {
+      "pattern": "^a$)",
+      "accepted": false,
+      "origin": "mutation:append-close-parenthesis"
+    },
+    {
+      "pattern": "(\u00e9",
+      "accepted": false,
+      "origin": "mutation:prepend-open-parenthesis"
+    },
+    {
+      "pattern": "(\\d{4}",
+      "accepted": false,
+      "origin": "mutation:prepend-open-parenthesis"
+    },
+    {
+      "pattern": "([a-z]+",
+      "accepted": false,
+      "origin": "mutation:prepend-open-parenthesis"
+    },
+    {
+      "pattern": "(^a$",
+      "accepted": false,
+      "origin": "mutation:prepend-open-parenthesis"
+    },
+    {
+      "pattern": "*\u00e9",
+      "accepted": false,
+      "origin": "mutation:prepend-quantifier"
+    },
+    {
+      "pattern": "*\\d{4}",
+      "accepted": false,
+      "origin": "mutation:prepend-quantifier"
+    },
+    {
+      "pattern": "*[a-z]+",
+      "accepted": false,
+      "origin": "mutation:prepend-quantifier"
+    },
+    {
+      "pattern": "*^a$",
+      "accepted": false,
+      "origin": "mutation:prepend-quantifier"
+    },
+    {
+      "pattern": "\u00e9]",
+      "accepted": false,
+      "origin": "mutation:append-close-bracket"
+    },
+    {
+      "pattern": "\\d{4}]",
+      "accepted": false,
+      "origin": "mutation:append-close-bracket"
+    },
+    {
+      "pattern": "[a-z]+]",
+      "accepted": false,
+      "origin": "mutation:append-close-bracket"
+    },
+    {
+      "pattern": "^a$]",
+      "accepted": false,
+      "origin": "mutation:append-close-bracket"
+    },
+    {
+      "pattern": "\u00e9{",
+      "accepted": false,
+      "origin": "mutation:append-open-brace"
+    },
+    {
+      "pattern": "\\d{4}{",
+      "accepted": false,
+      "origin": "mutation:append-open-brace"
+    },
+    {
+      "pattern": "[a-z]+{",
+      "accepted": false,
+      "origin": "mutation:append-open-brace"
+    },
+    {
+      "pattern": "^a${",
+      "accepted": false,
+      "origin": "mutation:append-open-brace"
+    },
+    {
+      "pattern": "\u00e9}",
+      "accepted": false,
+      "origin": "mutation:append-close-brace"
+    },
+    {
+      "pattern": "\\d{4}}",
+      "accepted": false,
+      "origin": "mutation:append-close-brace"
+    },
+    {
+      "pattern": "[a-z]+}",
+      "accepted": false,
+      "origin": "mutation:append-close-brace"
+    },
+    {
+      "pattern": "^a$}",
+      "accepted": false,
+      "origin": "mutation:append-close-brace"
+    },
+    {
+      "pattern": "\u00e9\\",
+      "accepted": false,
+      "origin": "mutation:append-backslash"
+    },
+    {
+      "pattern": "\\d{4}\\",
+      "accepted": false,
+      "origin": "mutation:append-backslash"
+    },
+    {
+      "pattern": "[a-z]+\\",
+      "accepted": false,
+      "origin": "mutation:append-backslash"
+    },
+    {
+      "pattern": "^a$\\",
+      "accepted": false,
+      "origin": "mutation:append-backslash"
+    },
+    {
+      "pattern": "\u00e9(?i)",
+      "accepted": false,
+      "origin": "mutation:append-group-flag"
+    },
+    {
+      "pattern": "\\d{4}(?i)",
+      "accepted": false,
+      "origin": "mutation:append-group-flag"
+    },
+    {
+      "pattern": "[a-z]+(?i)",
+      "accepted": false,
+      "origin": "mutation:append-group-flag"
+    },
+    {
+      "pattern": "^a$(?i)",
+      "accepted": false,
+      "origin": "mutation:append-group-flag"
+    },
+    {
+      "pattern": "\u00e9\ud800",
+      "accepted": false,
+      "origin": "mutation:append-lone-surrogate"
+    },
+    {
+      "pattern": "\\d{4}\ud800",
+      "accepted": false,
+      "origin": "mutation:append-lone-surrogate"
+    },
+    {
+      "pattern": "[a-z]+\ud800",
+      "accepted": false,
+      "origin": "mutation:append-lone-surrogate"
+    },
+    {
+      "pattern": "^a$\ud800",
+      "accepted": false,
+      "origin": "mutation:append-lone-surrogate"
+    },
+    {
+      "pattern": "\\d{4}+",
+      "accepted": false,
+      "origin": "mutation:append-possessive-quantifier"
+    },
+    {
+      "pattern": "\\w++",
+      "accepted": false,
+      "origin": "mutation:append-possessive-quantifier"
+    },
+    {
+      "pattern": "[^/]++",
+      "accepted": false,
+      "origin": "mutation:append-possessive-quantifier"
+    },
+    {
+      "pattern": "(?:19|20)\\d{2}+",
+      "accepted": false,
+      "origin": "mutation:append-possessive-quantifier"
+    },
+    {
+      "pattern": "\\s*+",
+      "accepted": false,
+      "origin": "mutation:append-possessive-quantifier"
+    }
+  ]
+}

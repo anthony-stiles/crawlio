@@ -1,0 +1,71 @@
+{
+    "version": 1,
+    "deployment": "example-dev",
+    "defaults": {
+        "database": "example_lake",
+        "mode": "active",
+        "timezone": "UTC",
+        "partitionKeys": [
+            {
+                "name": "dt",
+                "segment": "dt={value}"
+            }
+        ],
+        "partitionIndex": {
+            "name": "default_index"
+        },
+        "evolution": {
+            "preset": "manual",
+            "overrides": {
+                "columnAdded": "propose"
+            },
+            "bootstrap": false
+        },
+        "inspection": {
+            "parquetTailBytes": 65536,
+            "textHeadBytes": 65536,
+            "exactCountMaxBytes": 8388608
+        },
+        "removalGraceSeconds": 1800,
+        "reconcile": {
+            "lookbackHours": 72
+        }
+    },
+    "tables": [
+        {
+            "name": "inventory",
+            "location": "s3://example-lake/lake/inventory/",
+            "format": {
+                "type": "parquet"
+            },
+            "database": "example_other",
+            "mode": "active",
+            "timezone": "America/New_York",
+            "partitionKeys": [],
+            "partitionIndex": {
+                "name": "inventory-index"
+            },
+            "evolution": {
+                "preset": "strict",
+                "overrides": {},
+                "bootstrap": true
+            },
+            "inspection": {
+                "parquetTailBytes": 1024,
+                "textHeadBytes": 2048,
+                "exactCountMaxBytes": 4096
+            },
+            "removalGraceSeconds": 60,
+            "reconcile": {
+                "lookbackHours": 6
+            }
+        },
+        {
+            "name": "customers",
+            "location": "s3://example-lake/lake/customers/",
+            "format": {
+                "type": "json"
+            }
+        }
+    ]
+}
