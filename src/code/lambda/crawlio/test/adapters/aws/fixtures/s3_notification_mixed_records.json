@@ -1,0 +1,144 @@
+{
+  "Records": [
+    {
+      "eventVersion": "2.1",
+      "eventSource": "aws:s3",
+      "awsRegion": "us-east-1",
+      "eventTime": "2026-10-27T19:05:00.123Z",
+      "eventName": "ObjectCreated:Put",
+      "userIdentity": {
+        "principalId": "AWS:AIDAEXAMPLEPRINCIPAL"
+      },
+      "requestParameters": {
+        "sourceIPAddress": "203.0.113.10"
+      },
+      "responseElements": {
+        "x-amz-request-id": "EXAMPLEAA1B2C3D4",
+        "x-amz-id-2": "EXAMPLE/hostid/4e5f6a7b8c9d"
+      },
+      "s3": {
+        "s3SchemaVersion": "1.0",
+        "configurationId": "crawlio-object-events",
+        "bucket": {
+          "name": "example-lake",
+          "ownerIdentity": {
+            "principalId": "A1B2C3D4EXAMPLE"
+          },
+          "arn": "arn:aws:s3:::example-lake"
+        },
+        "object": {
+          "key": "lake/inventory/year%3D2026/month%3D10/part-3.parquet",
+          "size": 2048,
+          "eTag": "c3a1f0e2b4d6587a9c0b1d2e3f405162",
+          "sequencer": "0055AED6DCD90281F1"
+        }
+      }
+    },
+    {
+      "eventVersion": "2.3",
+      "eventSource": "aws:s3",
+      "awsRegion": "us-east-1",
+      "eventTime": "2026-10-27T19:05:30.000Z",
+      "eventName": "ObjectRestore:Completed",
+      "userIdentity": {
+        "principalId": "s3.amazonaws.com"
+      },
+      "requestParameters": {
+        "sourceIPAddress": "s3.amazonaws.com"
+      },
+      "responseElements": {
+        "x-amz-request-id": "EXAMPLEBB2C3D4E5",
+        "x-amz-id-2": "EXAMPLE/hostid/5f6a7b8c9d0e"
+      },
+      "s3": {
+        "s3SchemaVersion": "1.0",
+        "configurationId": "crawlio-object-events",
+        "bucket": {
+          "name": "example-lake",
+          "ownerIdentity": {
+            "principalId": "A1B2C3D4EXAMPLE"
+          },
+          "arn": "arn:aws:s3:::example-lake"
+        },
+        "object": {
+          "key": "lake/inventory/year%3D2026/month%3D10/part-9.parquet",
+          "size": 1024,
+          "eTag": "a1b2c3d4e5f60718293a4b5c6d7e8f90",
+          "sequencer": "0055AED6DCD90281F2"
+        }
+      },
+      "glacierEventData": {
+        "restoreEventData": {
+          "lifecycleRestorationExpiryTime": "2026-11-03T00:00:00.000Z",
+          "lifecycleRestoreStorageClass": "GLACIER"
+        }
+      }
+    },
+    {
+      "eventVersion": "2.1",
+      "eventSource": "aws:s3",
+      "awsRegion": "us-east-1",
+      "eventTime": "2026-10-27T19:06:30.000Z",
+      "eventName": "ObjectRemoved:Delete",
+      "userIdentity": {
+        "principalId": "AWS:AIDAEXAMPLEPRINCIPAL"
+      },
+      "requestParameters": {
+        "sourceIPAddress": "203.0.113.10"
+      },
+      "responseElements": {
+        "x-amz-request-id": "EXAMPLECC3D4E5F6",
+        "x-amz-id-2": "EXAMPLE/hostid/6a7b8c9d0e1f"
+      },
+      "s3": {
+        "s3SchemaVersion": "1.0",
+        "configurationId": "crawlio-object-events",
+        "bucket": {
+          "name": "example-lake",
+          "ownerIdentity": {
+            "principalId": "A1B2C3D4EXAMPLE"
+          },
+          "arn": "arn:aws:s3:::example-lake"
+        },
+        "object": {
+          "key": "lake/inventory/year%3D2026/month%3D10/part-4.parquet",
+          "sequencer": "0055AED6DCD90281F3"
+        }
+      }
+    },
+    {
+      "eventVersion": "2.1",
+      "eventSource": "aws:s3",
+      "awsRegion": "us-east-1",
+      "eventTime": "2026-10-27T19:07:45.500Z",
+      "eventName": "ObjectCreated:Copy",
+      "userIdentity": {
+        "principalId": "AWS:AIDAEXAMPLEPRINCIPAL"
+      },
+      "requestParameters": {
+        "sourceIPAddress": "203.0.113.10"
+      },
+      "responseElements": {
+        "x-amz-request-id": "EXAMPLEDD4E5F6A7",
+        "x-amz-id-2": "EXAMPLE/hostid/7b8c9d0e1f2a"
+      },
+      "s3": {
+        "s3SchemaVersion": "1.0",
+        "configurationId": "crawlio-object-events",
+        "bucket": {
+          "name": "example-lake",
+          "ownerIdentity": {
+            "principalId": "A1B2C3D4EXAMPLE"
+          },
+          "arn": "arn:aws:s3:::example-lake"
+        },
+        "object": {
+          "key": "lake/inventory/year%3D2026/month%3D10/part-5.parquet",
+          "size": 8192,
+          "eTag": "7d5b9e1a2c4f60839b1d3f5a7c9e0b24",
+          "sequencer": "0055AED6DCD90281F4"
+        }
+      }
+    }
+  ]
+}

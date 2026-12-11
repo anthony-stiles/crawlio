@@ -1,0 +1,609 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "urn:crawlio:schema:config:1",
+    "title": "crawlio configuration document",
+    "type": "object",
+    "properties": {
+        "version": {
+            "const": 1
+        },
+        "deployment": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{1,62}$"
+        },
+        "defaults": {
+            "$ref": "#/$defs/Defaults"
+        },
+        "tables": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+                "$ref": "#/$defs/Table"
+            }
+        },
+        "sinks": {
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/Sink"
+            },
+            "default": [
+                {
+                    "type": "log"
+                }
+            ]
+        }
+    },
+    "required": [
+        "version",
+        "deployment",
+        "defaults",
+        "tables"
+    ],
+    "additionalProperties": false,
+    "$defs": {
+        "Defaults": {
+            "type": "object",
+            "properties": {
+                "database": {
+                    "$ref": "#/$defs/GlueName"
+                },
+                "mode": {
+                    "$ref": "#/$defs/TableMode",
+                    "default": "active"
+                },
+                "timezone": {
+                    "$ref": "#/$defs/Timezone",
+                    "default": "UTC"
+                },
+                "partitionKeys": {
+                    "$ref": "#/$defs/PartitionKeys",
+                    "default": []
+                },
+                "partitionIndex": {
+                    "$ref": "#/$defs/PartitionIndex"
+                },
+                "evolution": {
+                    "$ref": "#/$defs/EvolutionPolicy"
+                },
+                "compatibility": {
+                    "$ref": "#/$defs/Compatibility"
+                },
+                "inspection": {
+                    "$ref": "#/$defs/InspectionLimits"
+                },
+                "removalGraceSeconds": {
+                    "$ref": "#/$defs/RemovalGraceSeconds",
+                    "default": 1800
+                },
+                "reconcile": {
+                    "$ref": "#/$defs/ReconcileSettings"
+                },
+                "integrity": {
+                    "$ref": "#/$defs/ObjectIntegrity"
+                }
+            },
+            "required": [
+                "database"
+            ],
+            "additionalProperties": false
+        },
+        "Table": {
+            "type": "object",
+            "properties": {
+                "name": {
+                    "$ref": "#/$defs/GlueName"
+                },
+                "location": {
+                    "$ref": "#/$defs/S3Prefix"
+                },
+                "format": {
+                    "$ref": "#/$defs/TableFormat"
+                },
+                "columns": {
+                    "$ref": "#/$defs/Columns"
+                },
+                "exclude": {
+                    "$ref": "#/$defs/ExcludeGlobs",
+                    "default": []
+                },
+                "database": {
+                    "$ref": "#/$defs/GlueName"
+                },
+                "mode": {
+                    "$ref": "#/$defs/TableMode"
+                },
+                "timezone": {
+                    "$ref": "#/$defs/Timezone"
+                },
+                "partitionKeys": {
+                    "$ref": "#/$defs/PartitionKeys"
+                },
+                "partitionIndex": {
+                    "$ref": "#/$defs/PartitionIndex"
+                },
+                "evolution": {
+                    "$ref": "#/$defs/EvolutionPolicy"
+                },
+                "compatibility": {
+                    "$ref": "#/$defs/Compatibility"
+                },
+                "inspection": {
+                    "$ref": "#/$defs/InspectionLimits"
+                },
+                "removalGraceSeconds": {
+                    "$ref": "#/$defs/RemovalGraceSeconds"
+                },
+                "reconcile": {
+                    "$ref": "#/$defs/ReconcileSettings"
+                },
+                "integrity": {
+                    "$ref": "#/$defs/ObjectIntegrity"
+                }
+            },
+            "required": [
+                "name",
+                "location",
+                "format"
+            ],
+            "additionalProperties": false,
+            "if": {
+                "type": "object",
+                "properties": {
+                    "format": {
+                        "type": "object",
+                        "properties": {
+                            "type": {
+                                "const": "csv"
+                            }
+                        },
+                        "required": [
+                            "type"
+                        ]
+                    }
+                },
+                "required": [
+                    "format"
+                ]
+            },
+            "then": {
+                "required": [
+                    "columns"
+                ]
+            }
+        },
+        "GlueName": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]{1,255}$"
+        },
+        "S3Prefix": {
+            "type": "string",
+            "pattern": "^s3://[^/]+/([^/]+/)*$"
+        },
+        "TableMode": {
+            "type": "string",
+            "enum": [
+                "active",
+                "shadow"
+            ]
+        },
+        "Timezone": {
+            "type": "string",
+            "minLength": 1
+        },
+        "RemovalGraceSeconds": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 2592000
+        },
+        "Columns": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+                "$ref": "#/$defs/Column"
+            }
+        },
+        "Column": {
+            "type": "object",
+            "properties": {
+                "name": {
+                    "type": "string",
+                    "minLength": 1
+                },
+                "type": {
+                    "type": "string",
+                    "minLength": 1
+                }
+            },
+            "required": [
+                "name",
+                "type"
+            ],
+            "additionalProperties": false
+        },
+        "ExcludeGlobs": {
+            "type": "array",
+            "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[^/]"
+            }
+        },
+        "PartitionKeys": {
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/PartitionKey"
+            }
+        },
+        "PartitionKey": {
+            "type": "object",
+            "properties": {
+                "name": {
+                    "$ref": "#/$defs/GlueName"
+                },
+                "segment": {
+                    "type": "string",
+                    "pattern": "^(?![^/]*\\{value\\}[^/]*\\{value\\})[^/]*\\{value\\}[^/]*$"
+                },
+                "pattern": {
+                    "type": "string",
+                    "minLength": 1
+                }
+            },
+            "required": [
+                "name",
+                "segment"
+            ],
+            "additionalProperties": false
+        },
+        "PartitionIndex": {
+            "type": "object",
+            "properties": {
+                "name": {
+                    "type": "string",
+                    "minLength": 1
+                }
+            },
+            "required": [
+                "name"
+            ],
+            "additionalProperties": false
+        },
+        "EvolutionPolicy": {
+            "type": "object",
+            "properties": {
+                "preset": {
+                    "type": "string",
+                    "enum": [
+                        "auto",
+                        "additive",
+                        "manual",
+                        "strict"
+                    ],
+                    "default": "auto"
+                },
+                "overrides": {
+                    "$ref": "#/$defs/EvolutionOverrides",
+                    "default": {}
+                },
+                "bootstrap": {
+                    "type": "boolean",
+                    "default": false
+                }
+            },
+            "additionalProperties": false
+        },
+        "Compatibility": {
+            "type": "object",
+            "properties": {
+                "readers": {
+                    "type": "array",
+                    "minItems": 1,
+                    "uniqueItems": true,
+                    "items": {
+                        "type": "string",
+                        "$ref": "#/$defs/CompatibilityReader"
+                    },
+                    "default": [
+                        "unknown"
+                    ]
+                }
+            },
+            "additionalProperties": false
+        },
+        "CompatibilityReader": {
+            "type": "string",
+            "enum": [
+                "unknown",
+                "athena-v3",
+                "spark-3.5",
+                "spark-4",
+                "hive-3"
+            ]
+        },
+        "EvolutionOverrides": {
+            "type": "object",
+            "properties": {
+                "columnAdded": {
+                    "$ref": "#/$defs/ChangeAction"
+                },
+                "fieldAdded": {
+                    "$ref": "#/$defs/ChangeAction"
+                },
+                "typeWidened": {
+                    "$ref": "#/$defs/ChangeAction"
+                },
+                "typeNarrowerInFile": {
+                    "$ref": "#/$defs/NonApplyChangeAction"
+                },
+                "typeConflict": {
+                    "$ref": "#/$defs/NonApplyChangeAction"
+                },
+                "positionMismatch": {
+                    "$ref": "#/$defs/NonApplyChangeAction"
+                },
+                "columnMissing": {
+                    "$ref": "#/$defs/NonApplyChangeAction"
+                },
+                "fieldMissing": {
+                    "$ref": "#/$defs/NonApplyChangeAction"
+                },
+                "fieldCaseMismatch": {
+                    "$ref": "#/$defs/NonApplyChangeAction"
+                }
+            },
+            "additionalProperties": false
+        },
+        "ChangeAction": {
+            "type": "string",
+            "enum": [
+                "apply",
+                "propose",
+                "quarantine",
+                "ignore"
+            ]
+        },
+        "NonApplyChangeAction": {
+            "type": "string",
+            "enum": [
+                "propose",
+                "quarantine",
+                "ignore"
+            ]
+        },
+        "InspectionLimits": {
+            "type": "object",
+            "properties": {
+                "parquetTailBytes": {
+                    "type": "integer",
+                    "minimum": 8,
+                    "default": 65536
+                },
+                "textHeadBytes": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "default": 65536
+                },
+                "exactCountMaxBytes": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "default": 8388608
+                }
+            },
+            "additionalProperties": false
+        },
+        "ReconcileSettings": {
+            "type": "object",
+            "properties": {
+                "lookbackHours": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 1056,
+                    "default": 72
+                }
+            },
+            "additionalProperties": false
+        },
+        "ObjectIntegrity": {
+            "type": "string",
+            "enum": [
+                "etag",
+                "sha256"
+            ],
+            "default": "etag"
+        },
+        "TableFormat": {
+            "type": "object",
+            "discriminator": {
+                "propertyName": "type"
+            },
+            "oneOf": [
+                {
+                    "$ref": "#/$defs/ParquetFormat"
+                },
+                {
+                    "$ref": "#/$defs/CsvFormat"
+                },
+                {
+                    "$ref": "#/$defs/JsonFormat"
+                }
+            ]
+        },
+        "ParquetFormat": {
+            "type": "object",
+            "properties": {
+                "type": {
+                    "const": "parquet"
+                }
+            },
+            "required": [
+                "type"
+            ],
+            "additionalProperties": false
+        },
+        "CsvFormat": {
+            "type": "object",
+            "properties": {
+                "type": {
+                    "const": "csv"
+                },
+                "delimiter": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 1,
+                    "pattern": "^[^\\n\\r]*$",
+                    "default": ","
+                },
+                "headerLines": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 1,
+                    "default": 1
+                },
+                "quoteChar": {
+                    "type": [
+                        "string",
+                        "null"
+                    ],
+                    "minLength": 1,
+                    "maxLength": 1,
+                    "pattern": "^[^\\n\\r]*$",
+                    "default": null
+                },
+                "compression": {
+                    "$ref": "#/$defs/Compression",
+                    "default": "none"
+                }
+            },
+            "required": [
+                "type"
+            ],
+            "additionalProperties": false
+        },
+        "JsonFormat": {
+            "type": "object",
+            "properties": {
+                "type": {
+                    "const": "json"
+                },
+                "compression": {
+                    "$ref": "#/$defs/Compression",
+                    "default": "none"
+                }
+            },
+            "required": [
+                "type"
+            ],
+            "additionalProperties": false
+        },
+        "Compression": {
+            "type": "string",
+            "enum": [
+                "none",
+                "gzip"
+            ]
+        },
+        "Sink": {
+            "type": "object",
+            "discriminator": {
+                "propertyName": "type"
+            },
+            "oneOf": [
+                {
+                    "$ref": "#/$defs/LogSink"
+                },
+                {
+                    "$ref": "#/$defs/EventBridgeSink"
+                }
+            ]
+        },
+        "LogSink": {
+            "type": "object",
+            "properties": {
+                "type": {
+                    "const": "log"
+                },
+                "filter": {
+                    "$ref": "#/$defs/SinkFilter"
+                }
+            },
+            "required": [
+                "type"
+            ],
+            "additionalProperties": false
+        },
+        "EventBridgeSink": {
+            "type": "object",
+            "properties": {
+                "type": {
+                    "const": "eventbridge"
+                },
+                "busName": {
+                    "type": "string",
+                    "minLength": 1
+                },
+                "filter": {
+                    "$ref": "#/$defs/SinkFilter"
+                }
+            },
+            "required": [
+                "type",
+                "busName"
+            ],
+            "additionalProperties": false
+        },
+        "SinkFilter": {
+            "type": "object",
+            "properties": {
+                "events": {
+                    "type": "array",
+                    "minItems": 1,
+                    "uniqueItems": true,
+                    "items": {
+                        "type": "string",
+                        "$ref": "#/$defs/DomainEventType"
+                    }
+                },
+                "origins": {
+                    "type": "array",
+                    "minItems": 1,
+                    "uniqueItems": true,
+                    "items": {
+                        "type": "string",
+                        "$ref": "#/$defs/EventOrigin"
+                    }
+                },
+                "modes": {
+                    "type": "array",
+                    "minItems": 1,
+                    "uniqueItems": true,
+                    "items": {
+                        "type": "string",
+                        "$ref": "#/$defs/TableMode"
+                    }
+                }
+            },
+            "additionalProperties": false
+        },
+        "DomainEventType": {
+            "type": "string",
+            "enum": [
+                "PartitionAvailable",
+                "SchemaChanged",
+                "SchemaChangeProposed",
+                "SchemaQuarantined",
+                "ObjectRejected",
+                "PartitionEmptyCandidate",
+                "PartitionRemoved",
+                "LayoutViolation"
+            ]
+        },
+        "EventOrigin": {
+            "type": "string",
+            "enum": [
+                "notification",
+                "reconcile",
+                "operator"
+            ]
+        }
+    }
+}

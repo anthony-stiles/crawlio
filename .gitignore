@@ -1,0 +1,31 @@
+.vscode
+.idea/
+.DS_Store
+.hypothesis/
+.coverage
+htmlcov/
+.ruff_cache/
+dist/
+# TS Git
+*.d.ts
+*.d.ts.map
+*.js
+*.js.map
+!jest.config.js
+*.tgz
+**/node_modules
+dist
+node_modules
+
+#Python Git
+*.coverage
+**/__pycache__
+**/.mypy_cache
+**/.pytest_cache
+**/.ruff_cache
+**/.venv
+**/htmlcov
+
+# CDK Asset Staging Directory
+.cdk.staging
+cdk.out

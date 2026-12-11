@@ -1,0 +1,6 @@
+DEPLOYMENT_PATTERN = r"^[a-z0-9][a-z0-9-]{1,62}$"
+GLUE_NAME_PATTERN = r"^[a-z0-9_]{1,255}$"
+S3_PREFIX_PATTERN = r"^s3://[^/]+/([^/]+/)*$"
+PARTITION_SEGMENT_PATTERN = r"^(?![^/]*\{value\}[^/]*\{value\})[^/]*\{value\}[^/]*$"
+RELATIVE_GLOB_PATTERN = r"^[^/]"
+SINGLE_LINE_PATTERN = r"^[^\n\r]*$"

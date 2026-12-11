@@ -1,0 +1,72 @@
+{
+  "Records": [
+    {
+      "eventVersion": "2.1",
+      "eventSource": "aws:s3",
+      "awsRegion": "us-east-1",
+      "eventTime": "2026-10-27T19:12:00.000Z",
+      "eventName": "ObjectCreated:Put",
+      "userIdentity": {
+        "principalId": "AWS:AIDAEXAMPLEPRINCIPAL"
+      },
+      "requestParameters": {
+        "sourceIPAddress": "203.0.113.10"
+      },
+      "responseElements": {
+        "x-amz-request-id": "EXAMPLE0A7B8C9D0",
+        "x-amz-id-2": "EXAMPLE/hostid/0e1f2a3b4c5d"
+      },
+      "s3": {
+        "s3SchemaVersion": "1.0",
+        "configurationId": "crawlio-object-events",
+        "bucket": {
+          "name": "example-lake",
+          "ownerIdentity": {
+            "principalId": "A1B2C3D4EXAMPLE"
+          },
+          "arn": "arn:aws:s3:::example-lake"
+        },
+        "object": {
+          "key": "lake/inventory/year%3D2026/month%3D10/Z%C3%BCrich.parquet",
+          "size": 1024,
+          "eTag": "3b5d7f9a1c2e4a6c8e0b2d4f6a8c0e12",
+          "sequencer": "0055AED6DCD90281F7"
+        }
+      }
+    },
+    {
+      "eventVersion": "2.1",
+      "eventSource": "aws:s3",
+      "awsRegion": "us-east-1",
+      "eventTime": "2026-10-27T19:12:30.000Z",
+      "eventName": "ObjectCreated:Put",
+      "userIdentity": {
+        "principalId": "AWS:AIDAEXAMPLEPRINCIPAL"
+      },
+      "requestParameters": {
+        "sourceIPAddress": "203.0.113.10"
+      },
+      "responseElements": {
+        "x-amz-request-id": "EXAMPLE1B8C9D0E1",
+        "x-amz-id-2": "EXAMPLE/hostid/1f2a3b4c5d6e"
+      },
+      "s3": {
+        "s3SchemaVersion": "1.0",
+        "configurationId": "crawlio-object-events",
+        "bucket": {
+          "name": "example-lake",
+          "ownerIdentity": {
+            "principalId": "A1B2C3D4EXAMPLE"
+          },
+          "arn": "arn:aws:s3:::example-lake"
+        },
+        "object": {
+          "key": "lake/inventory/year%3D2026/month%3D10/%E6%9D%B1%E4%BA%AC.parquet",
+          "size": 2048,
+          "eTag": "4c6e8a0b2d3f5b7d9f1c3e5a7b9d1f23",
+          "sequencer": "0055AED6DCD90281F8"
+        }
+      }
+    }
+  ]
+}

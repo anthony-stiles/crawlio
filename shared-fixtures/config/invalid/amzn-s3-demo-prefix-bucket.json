@@ -1,0 +1,16 @@
+{
+    "version": 1,
+    "deployment": "example-dev",
+    "defaults": {
+        "database": "example_lake"
+    },
+    "tables": [
+        {
+            "name": "inventory",
+            "location": "s3://amzn-s3-demo-example-lake/lake/inventory/",
+            "format": {
+                "type": "parquet"
+            }
+        }
+    ]
+}

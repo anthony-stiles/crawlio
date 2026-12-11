@@ -1,0 +1,28 @@
+{
+  "version": "0",
+  "id": "40a1ee37-f244-bba1-3bda-3d3dce6a72b1",
+  "detail-type": "Object Restore Completed",
+  "source": "aws.s3",
+  "account": "123456789012",
+  "time": "2026-10-27T21:00:00Z",
+  "region": "us-east-1",
+  "resources": [
+    "arn:aws:s3:::example-lake"
+  ],
+  "detail": {
+    "version": "0",
+    "bucket": {
+      "name": "example-lake"
+    },
+    "object": {
+      "key": "lake/inventory/year=2026/month=10/part-9.parquet",
+      "size": 1024,
+      "etag": "a1b2c3d4e5f60718293a4b5c6d7e8f90",
+      "version-id": "DH723ipervklg9GbbOgq9V.S.Zum2ABE"
+    },
+    "request-id": "2DJ94B062841CI7M",
+    "requester": "s3.amazonaws.com",
+    "restore-expiry-time": "2026-11-03T00:00:00Z",
+    "source-storage-class": "GLACIER"
+  }
+}

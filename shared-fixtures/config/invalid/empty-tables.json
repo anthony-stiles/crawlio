@@ -1,0 +1,8 @@
+{
+    "version": 1,
+    "deployment": "example-dev",
+    "defaults": {
+        "database": "example_lake"
+    },
+    "tables": []
+}

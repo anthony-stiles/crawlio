@@ -1,0 +1,63 @@
+{
+    "version": 1,
+    "deployment": "example-dev",
+    "defaults": {
+        "database": "example_lake",
+        "partitionKeys": [
+            {
+                "name": "k1",
+                "segment": "k1={value}",
+                "pattern": "a*"
+            },
+            {
+                "name": "k2",
+                "segment": "k2={value}",
+                "pattern": "a+?"
+            },
+            {
+                "name": "k3",
+                "segment": "k3={value}",
+                "pattern": "a??"
+            },
+            {
+                "name": "k4",
+                "segment": "k4={value}",
+                "pattern": "a{0}"
+            },
+            {
+                "name": "k5",
+                "segment": "k5={value}",
+                "pattern": "a{3}?"
+            },
+            {
+                "name": "k6",
+                "segment": "k6={value}",
+                "pattern": "a{2,}"
+            },
+            {
+                "name": "k7",
+                "segment": "k7={value}",
+                "pattern": "a{1,1000}?"
+            },
+            {
+                "name": "k8",
+                "segment": "k8={value}",
+                "pattern": ".*"
+            },
+            {
+                "name": "k9",
+                "segment": "k9={value}",
+                "pattern": "a{0001}b{1000}c{2,5}"
+            }
+        ]
+    },
+    "tables": [
+        {
+            "name": "inventory",
+            "location": "s3://example-lake/lake/inventory/",
+            "format": {
+                "type": "parquet"
+            }
+        }
+    ]
+}

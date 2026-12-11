@@ -1,0 +1,17 @@
+{
+  "extends": "@crawlio/config/default/tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "dist",
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": [
+    "bin",
+    "lib",
+    "scripts",
+    "test"
+  ]
+}

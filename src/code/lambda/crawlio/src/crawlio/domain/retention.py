@@ -1,0 +1,5 @@
+from datetime import timedelta
+
+RECEIPT_TTL = timedelta(days=45)
+RECONCILE_LOOKBACK_MARGIN = timedelta(days=1)
+MAXIMUM_RECONCILE_LOOKBACK = RECEIPT_TTL - RECONCILE_LOOKBACK_MARGIN

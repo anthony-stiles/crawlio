@@ -1,0 +1,40 @@
+{
+  "name": "@crawlio/models",
+  "version": "0.1.0-alpha.1",
+  "description": "crawlio configuration contract: JSON Schema, TypeScript types and validator",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    },
+    "./schema/crawlio-config.schema.json": "./schema/crawlio-config.schema.json"
+  },
+  "files": [
+    "dist/src",
+    "dist/schema",
+    "schema"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "anthonystiles",
+  "license": "Apache-2.0",
+  "type": "commonjs",
+  "dependencies": {
+    "ajv": "^8.20.0"
+  },
+  "devDependencies": {
+    "@crawlio/config": "*",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.19.2",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.15",
+    "typescript": "~5.9.3"
+  }
+}

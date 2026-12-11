@@ -1,0 +1,31 @@
+{
+    "version": 1,
+    "deployment": "example-dev",
+    "defaults": {
+        "database": "example_lake",
+        "removalGraceSeconds": 2592000,
+        "reconcile": {
+            "lookbackHours": 1056
+        }
+    },
+    "tables": [
+        {
+            "name": "inventory",
+            "location": "s3://example-lake/lake/inventory/",
+            "format": {
+                "type": "parquet"
+            },
+            "removalGraceSeconds": 2592000,
+            "reconcile": {
+                "lookbackHours": 1056
+            }
+        },
+        {
+            "name": "customers",
+            "location": "s3://example-lake/lake/customers/",
+            "format": {
+                "type": "json"
+            }
+        }
+    ]
+}

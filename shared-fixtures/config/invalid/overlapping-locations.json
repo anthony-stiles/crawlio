@@ -1,0 +1,23 @@
+{
+    "version": 1,
+    "deployment": "example-dev",
+    "defaults": {
+        "database": "example_lake"
+    },
+    "tables": [
+        {
+            "name": "customers",
+            "location": "s3://example-lake/lake/customers/",
+            "format": {
+                "type": "json"
+            }
+        },
+        {
+            "name": "leads_archive",
+            "location": "s3://example-lake/lake/customers/archive/",
+            "format": {
+                "type": "json"
+            }
+        }
+    ]
+}

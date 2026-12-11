@@ -1,0 +1,44 @@
+{
+    "version": 1,
+    "deployment": "example-dev",
+    "defaults": {
+        "database": "example_lake"
+    },
+    "tables": [
+        {
+            "name": "inventory",
+            "location": "s3://xn-example-lake/lake/inventory/",
+            "format": {
+                "type": "parquet"
+            }
+        },
+        {
+            "name": "customers",
+            "location": "s3://sthree/lake/customers/",
+            "format": {
+                "type": "json"
+            }
+        },
+        {
+            "name": "orders",
+            "location": "s3://example-s3alias-lake/lake/orders/",
+            "format": {
+                "type": "parquet"
+            }
+        },
+        {
+            "name": "returns",
+            "location": "s3://example-mrap/lake/returns/",
+            "format": {
+                "type": "parquet"
+            }
+        },
+        {
+            "name": "shipments",
+            "location": "s3://example--x-s3-lake/lake/shipments/",
+            "format": {
+                "type": "json"
+            }
+        }
+    ]
+}

@@ -1,0 +1,38 @@
+{
+  "Records": [
+    {
+      "eventVersion": "2.1",
+      "eventSource": "aws:s3",
+      "awsRegion": "us-east-1",
+      "eventTime": "2026-10-27T19:13:00.000Z",
+      "eventName": "ObjectCreated:Put",
+      "userIdentity": {
+        "principalId": "AWS:AIDAEXAMPLEPRINCIPAL"
+      },
+      "requestParameters": {
+        "sourceIPAddress": "203.0.113.10"
+      },
+      "responseElements": {
+        "x-amz-request-id": "EXAMPLE2C9D0E1F2",
+        "x-amz-id-2": "EXAMPLE/hostid/2a3b4c5d6e7f"
+      },
+      "s3": {
+        "s3SchemaVersion": "1.0",
+        "configurationId": "crawlio-object-events",
+        "bucket": {
+          "name": "example-lake",
+          "ownerIdentity": {
+            "principalId": "A1B2C3D4EXAMPLE"
+          },
+          "arn": "arn:aws:s3:::example-lake"
+        },
+        "object": {
+          "key": "lake/inventory/year%3D2026/month%3D10/part-6.parquet",
+          "size": 1024,
+          "eTag": "\"5d7f9b1c3e4a6c8e0a2d4f6b8c0e1a34\"",
+          "sequencer": "0055AED6DCD90281F9"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "Service": "Amazon S3",
+  "Event": "s3:TestEvent",
+  "Time": "2026-10-27T19:00:00.000Z",
+  "Bucket": "example-lake",
+  "RequestId": "EXAMPLE5A1B2C3D4",
+  "HostId": "EXAMPLE/hostid/9f8e7d6c5b4a"
+}
